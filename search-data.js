@@ -120,6 +120,13 @@ window.SEARCH_DATA = [
     type: "success-story"
   },
   {
+    title: "AI Accelerates. Nonstop Anchors.",
+    url: "ai-accelerates-nonstop-anchors.html",
+    description: "Phil Ly on modernizing HPE Nonstop with AI without surrendering evidence, control or accountability: Navigator, Atlas, a five-step roadmap and AI services.",
+    keywords: "AI, Nonstop, Navigator, Atlas, modernization, The Connection, article, Phil Ly, MCP, knowledge loss, roadmap",
+    type: "news"
+  },
+  {
     title: "TIC News",
     url: "tic-news.html",
     description: "Stay updated with TIC News - covering current and future events at TIC Software, new team members, partnerships, and industry insights.",

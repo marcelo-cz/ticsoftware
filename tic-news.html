@@ -862,6 +862,8 @@
             font-weight: 700 !important;
             text-decoration: underline !important;
         }
+        /* the webinar card is white, so its contact link goes back to blue */
+        .featured-card-aiweb p a[href*="get-in-touch"] { color: #003d99 !important; }
 
         .news-status {
             display: inline-block;
@@ -1390,19 +1392,16 @@
     <!-- Main Content -->
     <main>
 
-        <!-- Featured Article -->
+        <!-- Featured Article: Phil Ly's Connection article -->
         <section>
             <div class="featured-article">
-                <div>
-                    <img class="featured-webinar-image" width="612" height="284" loading="lazy" src="./images/webinario.jpg" alt="Webinar">
-                    <p style="font-size: 0.9rem; margin: 1rem 0 0;">For more info, please <a href="ticteam.html#get-in-touch" style="text-decoration: none; font-weight: 600;">contact us</a>.</p>
-                    <span class="news-status" style="margin: 0.75rem 0 0;">Event has Ended</span>
-                </div>
+                <a href="ai-accelerates-nonstop-anchors.html"><img class="featured-webinar-image" width="678" height="381" src="./images/redesign/ai-anchors-hero.jpg" alt="AI in glowing blue letters on a digital circuit background, with the TICSoftware.ai logo"></a>
                 <div class="featured-article-content">
-                    <div class="featured-article-date">Webinar &middot; October 2026 (Online)</div>
-                    <h2>AI for Nonstop: Our TBC Sessions, In One Webinar</h2>
-                    <p class="featured-article-excerpt">Our two sessions at TBC were very well received. For everyone who couldn't make it (or wants a replay), we've combined both into one webinar.</p>
-                    <p class="featured-article-excerpt">Walk away knowing what AI can really do for your Nonstop systems today, and how to use it safely alongside your team's own knowledge to make changes faster and with less risk.</p>
+                    <div class="featured-article-date">Article &middot; As published in The Connection</div>
+                    <h2>AI Accelerates. Nonstop Anchors.</h2>
+                    <p class="featured-article-excerpt">How do you use AI on Nonstop without surrendering evidence, control or accountability? Phil Ly shares how TIC built Navigator and Atlas to tackle resource scarcity, knowledge loss and modernization risk, with insights from Tim Dunne, Gabriela Claure and Donald Wickham.</p>
+                    <p class="featured-article-excerpt">Plus TIC&rsquo;s five-step roadmap for AI on Nonstop and the AI services that help teams apply it to their own code.</p>
+                    <a href="ai-accelerates-nonstop-anchors.html" class="read-more">Read the Article &rarr;</a>
                 </div>
             </div>
         </section>
@@ -1410,6 +1409,16 @@
         <!-- News Grid -->
         <section>
             <div class="news-grid">
+                <!-- AI for Nonstop webinar (moved down from the featured slot) -->
+                <div class="news-card featured-card-aiweb">
+                    <img class="featured-webinar-image" width="612" height="284" loading="lazy" src="./images/webinario.jpg" alt="Webinar" style="margin-bottom: 1rem;">
+                    <div class="featured-article-date">Webinar &middot; October 2026 (Online)</div>
+                    <h3>AI for Nonstop: Our TBC Sessions, In One Webinar</h3>
+                    <p>Our two sessions at TBC were very well received. For everyone who couldn't make it (or wants a replay), we've combined both into one webinar.</p>
+                    <p>Walk away knowing what AI can really do for your Nonstop systems today, and how to use it safely alongside your team's own knowledge to make changes faster and with less risk.</p>
+                    <span class="news-status">Event has Ended</span>
+                    <p style="font-size: 0.9rem; margin: 1rem 0 0;">For more info, please <a href="ticteam.html#get-in-touch" style="text-decoration: none; font-weight: 600;">contact us</a>.</p>
+                </div>
                 <!-- TIC Talk October Edition -->
                 <div class="news-card featured-card-tic-talk">
                     <div class="featured-article-date">TIC Talk &middot; October 2026 (Great Neck, NY)</div>
