@@ -862,8 +862,15 @@
             font-weight: 700 !important;
             text-decoration: underline !important;
         }
-        /* the webinar card is white, so its contact link goes back to blue */
-        .featured-card-aiweb p a[href*="get-in-touch"] { color: #003d99 !important; }
+        /* AI for Nonstop webinar card: the webinar banner as a darkened background, like the TIC Talk card */
+        .featured-card-aiweb {
+            background: linear-gradient(rgba(5, 15, 40, 0.72), rgba(5, 15, 40, 0.82)), url('./images/webinario.jpg') center / cover no-repeat;
+            color: var(--white);
+            padding: 3rem 2rem;
+        }
+        .featured-card-aiweb h3, .featured-card-aiweb p { color: var(--white); }
+        .featured-card-aiweb .featured-article-date { color: rgba(255, 255, 255, 0.8); }
+        .featured-card-aiweb .news-status { background-color: rgba(255, 255, 255, 0.15); color: var(--white); align-self: flex-start; }
 
         .news-status {
             display: inline-block;
@@ -1411,7 +1418,6 @@
             <div class="news-grid">
                 <!-- AI for Nonstop webinar (moved down from the featured slot) -->
                 <div class="news-card featured-card-aiweb">
-                    <img class="featured-webinar-image" width="612" height="284" loading="lazy" src="./images/webinario.jpg" alt="Webinar" style="margin-bottom: 1rem;">
                     <div class="featured-article-date">Webinar &middot; October 2026 (Online)</div>
                     <h3>AI for Nonstop: Our TBC Sessions, In One Webinar</h3>
                     <p>Our two sessions at TBC were very well received. For everyone who couldn't make it (or wants a replay), we've combined both into one webinar.</p>
