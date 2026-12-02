@@ -537,6 +537,14 @@
         .wn-blog-row > div { display: flex; flex-direction: column; gap: .45rem; }
         .wn-blog .btn { align-self: flex-start; margin-top: .4rem; }
         @media (max-width: 600px) { .wn-blog-row { grid-template-columns: 1fr; } }
+        .wn-article .wn-kicker { background: maroon; }
+        .wn-cover img { display: block; width: 100%; height: auto; border-radius: 6px; transition: transform .3s; }
+        .wn-cover { display: block; overflow: hidden; border-radius: 6px; }
+        .wn-cover:hover img { transform: scale(1.03); }
+        .wn-by { font-size: .82rem; font-weight: 600; color: #666; }
+        /* the article fills the box so its button lines up with the TICSoftware.Ai button beside it */
+        .wn-article { flex: 1; }
+        .wn-article .btn { align-self: center; margin-top: auto; }
 
         /* Products Section */
         .products-section {
@@ -1496,29 +1504,15 @@
             <div class="about-box wn-box">
                 <h2>What's New</h2>
 
-                <!-- What's New, part 1: tutorial video (hosted on ticsoftware.ai) -->
-                <div class="wn-part">
-                    <span class="wn-kicker">Video</span>
-                    <h3 class="wn-title">RAG in Action: Smarter, Safer Answers</h3>
-                    <video class="wn-video" controls playsinline preload="none" width="1920" height="1080"
-                           poster="https://ticsoftware.ai/images/Videos/Tutorials/rag-in-action-poster.jpg">
-                        <source src="https://ticsoftware.ai/images/Videos/Tutorials/rag-in-action.mp4" type="video/mp4">
-                        Your browser can't play this video. <a href="https://ticsoftware.ai/images/Videos/Tutorials/rag-in-action.mp4">Download it instead.</a>
-                    </video>
-                    <p class="wn-desc">How retrieval-augmented generation grounds AI answers in your trusted sources: fewer hallucinations, real citations, and no costly retraining.</p>
-                </div>
-
-                <!-- What's New, part 2: blog -->
-                <div class="wn-part wn-blog">
-                    <span class="wn-kicker">Blog</span>
-                    <div class="wn-blog-row">
-                        <img width="1600" height="900" loading="lazy" src="./images/Blogs%20%26%20Articles/AI%20Alone%20is%20not%20Enough/combo_workflow.png" alt="The Winning Combination: deterministic analysis, verified facts, AI explanation, SME review and a trusted knowledgebase">
-                        <div>
-                            <h3 class="wn-title">AI Alone Is Not Enough</h3>
-                            <p class="wn-desc">How generative AI can help Nonstop teams analyze, document and understand complex application programs, and why it needs more than an LLM.</p>
-                        </div>
-                    </div>
-                    <a href="https://ticsoftware.ai/blogs/ai-alone-is-not-enough" class="btn" target="_blank" rel="noopener">Read Article</a>
+                <!-- What's New: Phil Ly's article from The Connection -->
+                <div class="wn-part wn-article">
+                    <span class="wn-kicker">Article</span>
+                    <a href="ai-accelerates-nonstop-anchors.html" class="wn-cover"><img width="1000" height="848" src="./images/redesign/ai-anchors-connection-cover.jpg?v=2" alt="Cover of The Connection, November - December 2026: Phil Ly, President, TIC Software, with the cover story AI Accelerates. Nonstop Anchors. Building the AI-Enabled Future of Nonstop"></a>
+                    <h3 class="wn-title">AI Accelerates. Nonstop Anchors.</h3>
+                    <span class="wn-by">By Phil Ly &middot; The Connection, November&ndash;December 2026</span>
+                    <p class="wn-desc">How do you use AI on Nonstop without surrendering evidence, control or accountability? How TIC built Navigator and Atlas to tackle resource scarcity, knowledge loss and modernization risk, plus a five-step roadmap for AI on Nonstop.</p>
+                    <p class="wn-desc">Featuring insights from Tim Dunne, Gabriela Claure and Donald Wickham, and the AI services that help Nonstop teams put it to work on their own code.</p>
+                    <a href="ai-accelerates-nonstop-anchors.html" class="btn">Read the Article</a>
                 </div>
             </div>
             </div>
