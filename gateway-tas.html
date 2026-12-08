@@ -11,18 +11,21 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gateway TAS - Web Access to Nonstop Pathway | TIC Software</title>
-    <meta name="description" content="Gateway TAS - TIC Application Server providing HTTP web server capability and access to Pathway servers and legacy applications.">
+    <title>Gateway TAS: Web Access to Nonstop Pathway | TIC Software</title>
+    <meta name="description" content="TIC Application Server (TAS) is a Guardian-based web server and session manager that gives web browsers access to Nonstop Pathway server classes, with little or no change to legacy applications.">
+    <meta name="keywords" content="Nonstop systems, Nonstop modernization, COBOL, messaging solutions, gateway products, business intelligence, TIC Navigator, HPE Nonstop">
+    <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.ticsoftware.com/gateway-tas.html">
-    <meta property="og:title" content="Gateway TAS - Web Access to Nonstop Pathway | TIC Software">
-    <meta property="og:description" content="Gateway TAS - TIC Application Server providing HTTP web server capability and access to Pathway servers and legacy applications.">
+    <meta property="og:title" content="Gateway TAS: Web Access to Nonstop Pathway | TIC Software">
+    <meta property="og:description" content="TIC Application Server (TAS) is a Guardian-based web server and session manager that gives web browsers access to Nonstop Pathway server classes, with little or no change to legacy applications.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.ticsoftware.com/gateway-tas.html">
-    <meta property="og:image" content="https://www.ticsoftware.com/images/Logos/TIC_logo3-removebg-preview (1).png">
+    <meta property="og:image" content="https://ticsoftware.com/images/TIC_2026.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Gateway TAS - Web Access to Nonstop Pathway | TIC Software">
-    <meta name="twitter:description" content="Gateway TAS - TIC Application Server providing HTTP web server capability and access to Pathway servers and legacy applications.">
-    <meta name="twitter:image" content="https://www.ticsoftware.com/images/Logos/TIC_logo3-removebg-preview (1).png">
+    <meta name="twitter:title" content="TIC Software - HPE Nonstop Modernization &amp; Integration">
+    <meta name="twitter:description" content="TIC Software provides innovative technology solutions and consulting services for Nonstop systems modernization.">
+    <meta name="twitter:image" content="https://ticsoftware.com/images/TIC_2026.png">
+    <meta name="theme-color" content="#003d99">
     <link rel="icon" type="image/x-icon" href="./favicon.ico">
     <style>
         * {
@@ -208,211 +211,635 @@
 
         /* Hero Section */
         .hero {
-            display: grid;
-            grid-template-columns: 20% 80%;
-            height: 254px;
-            background-color: var(--white);
-        }
-
-        .hero-left {
+            height: 400px;
+            background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('./images/skyline_image_bgc2.jpg');
+            background-size: cover;
+            background-position: center bottom;
+            background-repeat: no-repeat;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 2rem;
-            background-color: #001a4d;
-            flex-direction: column;
-        }
-
-        .hero-left h1 {
-            font-size: 2rem;
             color: var(--white);
-            text-align: center;
-            line-height: 1.4;
-            font-weight: bold;
+            position: relative;
         }
 
-        .hero-right {
-            background-image: url('./images/Products/Gateway/Gateway_TAS.jpg');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
+        .hero-content {
+            text-align: left;
+            max-width: 1200px;
+            width: 100%;
+            padding: 0 2rem;
+        }
+
+        /* Page intro above the content cards */
+        .page-intro {
+            text-align: center;
+            border-bottom: none;
+            padding: 2.5rem 0 0.5rem;
+        }
+
+        .page-intro h1 {
+            font-size: clamp(1.9rem, 3.8vw, 2.7rem);
+            font-weight: 700;
+            line-height: 1.15;
+            color: var(--primary-blue);
+            margin-bottom: 0.6rem;
+        }
+
+        /* second line of the h1: descriptive, so the phrase still carries
+           heading weight without adding an h2 above the card grid */
+        .page-intro-sub {
+            display: block;
+            font-size: clamp(1.05rem, 1.9vw, 1.4rem);
+            font-weight: 600;
+            line-height: 1.25;
+            color: var(--dark-text);
+            margin-top: 0.35rem;
+        }
+
+        .page-intro-tagline {
+            font-size: clamp(1rem, 1.5vw, 1.15rem);
+            color: var(--dark-text);
+            /* 720px broke the line before "them."; this holds the sentence on one
+               line at desktop while still wrapping normally on narrow screens */
+            max-width: 860px;
+            margin: 0 auto;
         }
 
         /* Main Content */
         main {
             max-width: 1200px;
             margin: 0 auto;
-            padding: 0.5rem 2rem 2rem 2rem;
+            padding: 0 2rem;
         }
 
         section {
-            padding: 0;
+            padding: 2rem 0;
+            border-bottom: 1px solid var(--border-gray);
         }
 
-        h2 {
+        section:last-child {
+            border-bottom: none;
+        }
+
+        /* Who We Are & What's New Section */
+        .about-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: stretch;
+        }
+
+        .about-box {
+            padding: 2rem;
+            background-color: var(--white);
+            border-radius: 8px;
+            border: 2px solid var(--border-gray);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .about-box h2 {
             font-size: 1.8rem;
-            color: var(--primary-blue);
-            margin: 0.5rem 0 0.5rem 0;
-            font-weight: bold;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid var(--primary-blue);
+            padding-bottom: 0.75rem;
         }
 
-        h3 {
+        .about-box p {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            text-align: justify;
+            flex-grow: 1;
+        }
+
+        .about-box > .btn {
+            margin-top: auto;
+        }
+
+        /* two product buttons share the slot a single .btn used to fill */
+        /* .about-box p grows to fill the box, which suits a single block of
+           copy but pushed these two product paragraphs apart. The button
+           row below still pins itself to the bottom. */
+        .about-box.two-products p { flex-grow: 0; }
+
+        /* The section stretches both boxes to the taller one, and this box's
+           copy is shorter - which left ~139px of slack trailing after the last
+           button at 1280px. Spreading the two products down the box puts that
+           space between them instead, and keeps the boxes equal height. */
+        .about-box.two-products { justify-content: space-between; }
+
+        /* Each product stands on its own: box shot, copy, then the button that
+           goes with it - rather than both buttons sharing a row at the bottom. */
+        /* Box shot on the left, copy and its button on the right. The image
+           spans both rows so the text sits beside it rather than under it;
+           the box goes full width below 768px, so this holds on phones too. */
+        .about-box .product-item {
+            display: grid;
+            grid-template-columns: 130px 1fr;
+            column-gap: 1.25rem;
+            align-items: start;
+        }
+
+        .about-box .product-item + .product-item { margin-top: 1.5rem; }
+
+        /* The two crops differ slightly in proportion (620x471 against
+           664x477), which left one shot 6px taller than the other and the
+           blocks looking unmatched. Pinning both to one height lines the pair
+           up; at 93px they come out 122px and 129px wide, so both still sit
+           inside the 130px column. */
+        .about-box .product-item img {
+            grid-row: 1 / span 2;
+            display: block;
+            width: auto;
+            height: 93px;
+            max-width: 100%;
+            margin: 0;
+        }
+
+        .about-box .product-item p { margin-bottom: 0.75rem; }
+        /* Each button spans its copy column, so it lines up with the paragraph
+           above it on both edges rather than hugging its own label. */
+        .about-box .product-item .btn { justify-self: stretch; }
+
+        /* Below this the text column is under ~200px and the copy breaks into
+           two- and three-word lines, so the box shot goes back above the text. */
+        @media (max-width: 560px) {
+            .about-box .product-item { grid-template-columns: 1fr; row-gap: 0.75rem; }
+            .about-box .product-item img { grid-row: auto; width: 100%; height: auto; max-width: 200px; margin: 0 auto; }
+        }
+
+        .about-box .italic-text {
+            font-style: italic;
+            margin: 1.5rem 0;
+            padding: 1.5rem 0;
+            border-top: 2px solid var(--primary-blue);
+            border-bottom: 2px solid var(--primary-blue);
+        }
+
+        .event-details {
+            margin: 1.5rem 0;
+            padding: 1rem;
+            background-color: var(--light-gray);
+            border-radius: 4px;
+            font-size: 0.95rem;
+        }
+
+        .event-details p {
+            margin-bottom: 0.75rem;
+            text-align: left;
+        }
+
+        .nytug-box {
+            display: flex;
+            flex-direction: column;
+            grid-column: 1 / -1;
+            width: 100%;
+        }
+
+        .nytug-content {
+            display: flex;
+            gap: 2rem;
+            align-items: flex-start;
+        }
+
+        .nytug-logo {
+            flex: 0 0 330.625px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .nytug-logo img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        .nytug-logo .event-details {
+            margin: 0;
+            padding: 1rem;
+            background-color: var(--light-gray);
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        .nytug-logo .event-details p {
+            margin-bottom: 0.5rem;
+            text-align: left;
+        }
+
+        .address-indent {
+            display: block;
+            margin-left: 5.0rem;
+        }
+
+        .nytug-details {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nytug-details h3 {
             font-size: 1.3rem;
             color: var(--primary-blue);
-            margin: 1.5rem 0 1rem 0;
-            font-weight: bold;
+            margin: 0 0 1rem 0;
         }
 
-        p {
+        .nytug-details p {
             font-size: 0.95rem;
             line-height: 1.8;
             margin-bottom: 1rem;
             text-align: justify;
         }
 
-        ul {
-            margin-left: 2rem;
-            margin-bottom: 1rem;
+        .nytug-details .btn {
+            margin-top: auto;
+            align-self: center;
         }
 
-        li {
-            margin-bottom: 0.75rem;
-        }
-
-        .product-link {
+        .btn {
             display: inline-block;
-            padding: 0.5rem 1rem;
+            padding: 0.75rem 2rem;
             background-color: var(--primary-blue);
             color: var(--white);
             text-decoration: none;
             border-radius: 4px;
-            font-weight: 600;
-            font-size: 0.85rem;
-            margin-bottom: 0.75rem;
-            margin-right: 1rem;
             transition: all 0.3s;
+            border: 2px solid var(--primary-blue);
+            cursor: pointer;
+            font-weight: 600;
+            text-align: center;
         }
 
-        .product-link:hover {
+        .btn:hover {
             background-color: var(--light-blue);
+            border-color: var(--light-blue);
         }
 
-        .section-separator {
-            border-top: 2px solid var(--primary-blue);
-            margin: 1.5rem 0;
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-blue);
         }
 
-        .contact-title {
-            text-align: left;
-            font-size: 1.8rem;
+        .btn-secondary:hover {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .whats-new-image {
+            text-align: center;
+        }
+
+        .whats-new-image img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 1rem;
+        }
+
+        .whats-new-content {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .whats-new-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-blue);
+        }
+
+        .whats-new-content p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            text-align: justify;
+            flex-grow: 1;
+        }
+
+        .whats-new-content .btn {
+            margin-top: auto;
+        }
+
+        /* Products Section */
+        .products-section {
+            background-color: var(--light-gray);
+            padding-top: 1rem !important;
+            padding-bottom: 1rem !important;
+        }
+
+        .section-title {
+            font-size: 3.5rem;
             font-weight: bold;
             color: var(--primary-blue);
-            margin: 1.5rem 0 1rem 0;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
-        .contact-section {
-            padding: 0;
-            text-align: left;
-            margin-top: 0;
-            max-width: 400px;
-        }
-
-        .contact-section p {
-            font-size: 0.9rem;
-            margin: 0;
-            color: var(--dark-text);
-            text-align: left;
-        }
-
-        .contact-section a {
-            display: inline-block;
-            padding: 0.5rem 1rem;
-            background-color: var(--primary-blue);
-            color: var(--white);
-            text-decoration: none;
-            border-radius: 4px;
-            font-weight: 600;
-            font-size: 0.85rem;
-            transition: all 0.3s;
-        }
-
-        .contact-section a:hover {
-            background-color: var(--light-blue);
-        }
-
-        .tas-overview-section {
+        .products-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr;
+            grid-template-columns: repeat(4, 1fr);
             gap: 2rem;
-            align-items: center;
-            margin-bottom: 2rem;
-        }
-
-        .tas-overview-image {
-            width: 100%;
-            height: auto;
-            border-radius: 8px;
-        }
-
-        .tas-overview-box {
-            border: 2px solid var(--border-gray);
-            padding: 2rem;
-            border-radius: 8px;
-            background-color: var(--light-gray);
-        }
-
-        .tas-overview-box h2 {
-            margin-top: 0;
-            margin-bottom: 1rem;
-        }
-
-        .tas-overview-box p {
             margin-bottom: 0;
         }
 
-        .sticky-datasheet-btn {
-            position: fixed;
-            right: 2rem;
-            bottom: 2rem;
-            padding: 0.75rem 1.25rem;
+        .product-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 3rem;
+        }
+
+        .product-content {
+            padding: 2rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .product-card h3 {
+            font-size: 1.3rem;
+            font-weight: normal;
+            margin-bottom: 1rem;
+            margin-top: -1.5rem;
+            color: var(--white);
+            background-color: #7ECCC5;
+            padding: 0.5rem 1rem;
+            border-radius: 0;
+            width: calc(100% + 4rem);
+            margin-left: -2rem;
+            margin-right: -2rem;
+            text-align: center;
+        }
+
+        .product-card p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .product-card a {
+            color: var(--accent-red);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .product-card a:hover {
+            color: var(--primary-blue);
+        }
+
+        /* Services Section */
+        .services-section {
+            background-color: var(--white);
+        }
+
+        .services-section .section-title {
+            background-color: var(--white);
+            color: var(--primary-blue);
+            padding: 1.5rem 2rem;
+            border-radius: 8px 8px 0 0;
+            margin-bottom: 0;
+            border: 2px solid var(--border-gray);
+            border-bottom: none;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            background-color: var(--white);
+            padding: 0.25rem 2rem 2rem 2rem;
+            border-radius: 0 0 8px 8px;
+            border: 2px solid var(--border-gray);
+            border-top: none;
+        }
+
+        .service-card {
+            background-color: var(--white);
+            border: 2px solid var(--border-gray);
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: all 0.3s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card:hover {
+            border-color: var(--primary-blue);
+            box-shadow: 0 4px 12px rgba(0,61,153,0.1);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            width: 100%;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--dark-text);
+            text-decoration: underline;
+        }
+
+        .service-card p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .service-card a {
+            color: var(--accent-red);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .service-card a:hover {
+            color: var(--primary-blue);
+        }
+
+        /* Testimonials Section */
+        .testimonials-section {
+            background-color: var(--white);
+            text-align: center;
+            border: 1px solid #ccc !important;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid #ccc !important;
+        }
+
+        .testimonials-box {
+            background-color: var(--light-gray);
+            border: 1px solid var(--border-gray);
+            padding: 1.125rem;
+            border-radius: 8px;
+            margin-bottom: 0;
+        }
+
+        .testimonials-container {
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            gap: 1.125rem;
+            max-width: 1000px;
+            margin: 0 auto;
+            margin-top: 0;
+        }
+
+        .testimonials-slideshow {
+            position: relative;
+            max-width: 750px;
+            min-height: 112.5px;
+            flex: 1;
+            margin: 0;
+            padding: 0;
+        }
+
+        .testimonial-quote {
+            font-size: 1rem;
+            line-height: 1.8;
+            margin: 0;
+            font-style: italic;
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .testimonial-quote.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .testimonial-nav-btn {
+            padding: 0.75rem 1rem;
             background-color: var(--primary-blue);
             color: var(--white);
-            text-decoration: none;
+            border: 2px solid var(--primary-blue);
             border-radius: 4px;
             font-weight: 600;
-            font-size: 0.9rem;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            cursor: pointer;
             transition: all 0.3s;
-            z-index: 100;
+            font-size: 1.2rem;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
         }
 
-        .sticky-datasheet-btn:hover {
+        .testimonial-nav-btn:hover {
             background-color: var(--light-blue);
-            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+            border-color: var(--light-blue);
         }
 
-        /* Footer */
-        footer {
-            background-color: var(--dark-text);
-            color: var(--white);
-            padding: 2rem;
-            text-align: center;
-            font-size: 0.9rem;
+
+        .clients-carousel {
+            position: relative;
+            max-width: 1200px;
+            height: 200px;
+            margin: 0.3rem auto 0;
+            padding: 0 2rem;
+            overflow: hidden;
         }
 
-        /* Responsive */
-        @media (max-width: 768px) {
-            .hero {
-                grid-template-columns: 1fr;
-                height: auto;
-            }
-
-            nav {
-                gap: 1rem; flex-wrap: nowrap;
-                font-size: 0.85rem;
-            }
+        .client-carousel-slide {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            transition: transform 0.6s ease-in-out;
+            transform: translateX(100%);
+            top: 0;
+            left: 0;
         }
-    
+
+        .client-carousel-slide.active {
+            transform: translateX(0);
+            z-index: 10;
+        }
+
+        .client-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 268px;
+            height: 150px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .client-logo img {
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+        }
+
+        .client-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .client-logo {
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 1rem;
+        }
+
+        .client-logo img {
+            max-height: 100%;
+            max-width: 150px;
+        }
+
         /* Footer Styles */
         .site-footer {
             background: linear-gradient(135deg, #0a1929 0%, #0f2847 50%, #1a1a2e 100%);
@@ -718,239 +1145,1192 @@
                 width: 100%;
             }
         }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                gap: 1rem; flex-wrap: nowrap;
+                font-size: 0.85rem;
+            }
+
+            .about-section {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .products-grid,
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                height: 300px;
+            }
+
+            .client-logos {
+                gap: 1rem;
+            }
+        }
+        /* Event cards (ported from ticsoftware.ai What's New) */
+        .case-study-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto 0;
+        }
+        .case-study-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .case-study-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(65, 84, 255, 0.15);
+        }
+        .case-study-content {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .case-study-tag {
+            display: inline-block;
+            background: #E4E7FF;
+            color: #003d99;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        .case-study-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.75rem;
+            color: #1D1E2B;
+            min-height: 3.2rem;
+        }
+        .case-study-excerpt {
+            color: #1D1E2B;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+        .case-study-content .cta-button {
+            display: inline-block;
+            background: #003d99;
+            color: #ffffff;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.3s, box-shadow 0.3s;
+            margin-top: auto;
+        }
+        .case-study-content .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 61, 153, 0.3);
+        }
+
+        /* Single upcoming event: image left, detail right */
+        .event-horizontal {
+            display: grid;
+            grid-template-columns: 340px 1fr;
+            gap: 2rem;
+            align-items: center;
+            max-width: 1200px;
+            margin: 2rem auto 0;
+            background-color: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s;
+        }
+
+        .event-horizontal:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(65, 84, 255, 0.15);
+        }
+
+        .event-horizontal img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            background-color: #000000;
+        }
+
+        /* ===== TBC 2026 line in the What's New box =====
+           No logo and no card: the eyebrow leads, then the conference name and
+           the where/when beneath it. */
+        .about-box .case-study-tag { align-self: flex-start; margin-bottom: 0.9rem; }
+
+        /* HPE brand green */
+        /* Sized to hold one line. The box gives about 504px of content width
+           and this string is 69 characters, which needs ~450px at .85rem -
+           1rem came to ~530px and wrapped. nowrap keeps it honest; below
+           1100px the column narrows enough that wrapping is the better
+           outcome, so it is released there.
+
+           Scoped to .about-box because `.about-box p` is more specific than a
+           bare class on a <p>: unscoped, this was rendering at 0.95rem with a
+           1rem margin, so the width budget above never held and the media
+           query below was a no-op. .about-box is a flex column, so that 1rem
+           did not collapse against the next child either - it stacked. */
+        @media (max-width: 1100px) {
+        }
+
+        /* ===== Session entries in the What's New box =====
+           Every rule below is scoped to .about-box on purpose: `.about-box p`
+           is more specific than a bare class on a <p> and would otherwise pull
+           these back to 0.95rem and re-justify them. */
+        @media (max-width: 1100px) {
+        }
+
+        /* Native disclosure, so this page still needs no JavaScript. The
+           default marker is dropped for a caret that flips when open, and the
+           label swaps between the two spans in the summary. */
+        /* The button closes the box, spanning its full width.
+           colour has to be restated here: the white text came from
+           .case-study-content .cta-button, which only applied while the button
+           sat inside the event card - moved out, it inherited the box's dark
+           text on a dark blue background and disappeared. */
+        .event-horizontal .case-study-content { padding: 1.75rem 2rem 1.75rem 0; }
+        /* .case-study-content is a flex column, so inline-block children stretch */
+        .event-horizontal .case-study-tag { align-self: flex-start; }
+        .event-horizontal .case-study-content h3 { min-height: 0; }
+        .event-horizontal .case-study-excerpt { margin-bottom: 1.25rem; max-width: 70ch; }
+        .event-horizontal .cta-button { margin-top: 0; width: fit-content; }
+
+        @media (max-width: 768px) {
+            .case-study-grid { grid-template-columns: 1fr; }
+            .event-horizontal { grid-template-columns: 1fr; }
+            .event-horizontal .case-study-content { padding: 0 1.5rem 1.5rem; }
+        }
+
+        /* ================================================================
+           REDESIGN: header
+           Scoped to .rd-header so the original element rules (header, nav,
+           nav a) only provide the base; everything visible is set here.
+           ================================================================ */
+        header.rd-header {
+            position: sticky; top: 0; z-index: 1000; padding: 0;
+            background: rgba(255, 255, 255, .94); backdrop-filter: saturate(1.4) blur(10px);
+            border-bottom: 1px solid #E6EAF2; box-shadow: none;
+        }
+        .rd-header-in { max-width: 1240px; margin: 0 auto; padding: .7rem 2rem; display: flex; align-items: center; gap: 1.5rem; }
+        .rd-logo { display: flex; flex-direction: column; align-items: flex-start; gap: .2rem; text-decoration: none; margin-right: auto; flex: 0 0 auto; }
+        .rd-logo img { height: 48px; width: auto; display: block; }
+        .rd-tagline { font-size: .72rem; font-weight: 600; font-style: italic; color: #6B7488; letter-spacing: .01em; white-space: nowrap; }
+        header.rd-header nav.rd-nav { display: flex; align-items: center; gap: .3rem; white-space: nowrap; }
+        .rd-nav-link, .rd-dd-toggle {
+            display: inline-flex; align-items: center; gap: .3rem; padding: .55rem .8rem; border-radius: 9px;
+            font-size: .95rem; font-weight: 600; color: #0B1F44; text-decoration: none; transition: background .2s, color .2s;
+        }
+        .rd-nav-link:hover, .rd-dd-toggle:hover, .rd-dd:focus-within .rd-dd-toggle { background: #F1F4FA; color: #003d99; }
+        .rd-nav-link.active { color: #003d99; }
+        button.rd-dd-toggle { background: transparent; border: 0; font-family: inherit; cursor: default; }   /* About Us: opens its menu, links nowhere */
+        .rd-caret { width: 12px; height: 12px; transition: transform .2s; }
+        .rd-dd { position: relative; }
+        .rd-dd-menu {
+            position: absolute; top: calc(100% + 6px); left: 0; min-width: 220px; padding: .45rem;
+            background: #fff; border: 1px solid #E3E8F2; border-radius: 14px; box-shadow: 0 18px 40px rgba(11, 31, 68, .14);
+            opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity .18s, transform .18s, visibility .18s;
+        }
+        .rd-dd-menu::before { content: ''; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }  /* hover bridge */
+        .rd-dd:hover .rd-dd-menu, .rd-dd:focus-within .rd-dd-menu { opacity: 1; visibility: visible; transform: none; }
+        .rd-dd:hover .rd-caret, .rd-dd:focus-within .rd-caret { transform: rotate(180deg); }
+        .rd-dd-menu a { display: block; padding: .6rem .8rem; border-radius: 9px; font-size: .93rem; font-weight: 600; color: #0B1F44; text-decoration: none; }
+        .rd-dd-menu a:hover { background: #F1F4FA; color: #003d99; }
+
+        .rd-search { position: relative; display: flex; align-items: center; margin-left: .5rem; }
+        .rd-search-input {
+            width: 170px; padding: .55rem 2.4rem .55rem .95rem; border: 1.5px solid #DCE2EF; border-radius: 999px;
+            font: inherit; font-size: .9rem; color: #0B1F44; background: #fff; transition: width .25s, border-color .2s, box-shadow .2s;
+        }
+        .rd-search-input::placeholder { color: #8A93A6; }
+        .rd-search-input:focus { outline: none; width: 220px; border-color: #003d99; box-shadow: 0 0 0 3px rgba(0, 61, 153, .12); }
+        .rd-search-btn {
+            position: absolute; right: 4px; width: 32px; height: 32px; border: 0; border-radius: 50%; padding: 0;
+            display: flex; align-items: center; justify-content: center; background: transparent; color: #4A5570; cursor: pointer;
+        }
+        .rd-search-btn:hover { background: #F1F4FA; color: #003d99; }
+        .rd-search-btn svg { width: 17px; height: 17px; }
+        .rd-search .search-results { left: auto; right: 0; width: 320px; }
+        .rd-nav-cta {
+            margin-left: .4rem; padding: .62rem 1.15rem; border-radius: 10px; background: #003d99; color: #fff;
+            font-size: .93rem; font-weight: 700; text-decoration: none; box-shadow: 0 8px 18px rgba(0, 61, 153, .22); transition: transform .2s, box-shadow .2s;
+        }
+        .rd-nav-cta:hover { transform: translateY(-1px); box-shadow: 0 12px 24px rgba(0, 61, 153, .3); color: #fff; }
+
+        .rd-burger { display: none; width: 44px; height: 44px; border: 0; background: transparent; border-radius: 10px; cursor: pointer; padding: 10px; }
+        .rd-burger span { display: block; height: 2px; background: #0B1F44; border-radius: 2px; margin: 5px 0; transition: transform .25s, opacity .25s; }
+        .rd-burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+        .rd-burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+        .rd-burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+        @media (max-width: 1080px) {
+            .rd-header-in { padding: .6rem 1.25rem; flex-wrap: wrap; }
+            .rd-logo img { height: 42px; }
+            .rd-burger { display: block; }
+            header.rd-header nav.rd-nav {
+                display: none; flex-basis: 100%; flex-direction: column; align-items: stretch; gap: .1rem;
+                padding: .6rem 0 1rem; border-top: 1px solid #EEF1F6; margin-top: .4rem; white-space: normal;
+            }
+            header.rd-header.open nav.rd-nav { display: flex; }
+            .rd-nav-link, .rd-dd-toggle { justify-content: space-between; padding: .75rem .6rem; }
+            .rd-dd-menu { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none; border: 0; padding: 0 0 .3rem .8rem; min-width: 0; display: none; }
+            .rd-dd.open .rd-dd-menu { display: block; }
+            .rd-dd.open .rd-caret { transform: rotate(180deg); }
+            .rd-dd:hover .rd-caret { transform: none; }
+            .rd-dd.open:hover .rd-caret { transform: rotate(180deg); }
+            .rd-search { margin: .5rem 0; }
+            .rd-search-input, .rd-search-input:focus { width: 100%; }
+            .rd-search .search-results { width: auto; left: 0; }
+            .rd-nav-cta { margin: .4rem 0 0; text-align: center; }
+        }
+        @media (max-width: 420px) { .rd-tagline { font-size: .66rem; } }
+
+        /* ================================================================
+           REDESIGN: footer
+           ================================================================ */
+        .rd-footer { background: linear-gradient(180deg, #0B1F44 0%, #081633 100%); color: #B9C5DE; margin: 0; }
+        .rd-footer-in { max-width: 1240px; margin: 0 auto; padding: 4rem 2rem 1.6rem; }
+        .rd-fgrid { display: grid; grid-template-columns: 1.5fr repeat(4, minmax(0, .8fr)) 1.4fr; gap: 2rem; }
+        .rd-flogo img { height: 44px; width: auto; display: block; }
+        .rd-ftag { font-size: .78rem; font-style: italic; font-weight: 600; color: #9FB0D3; margin: .4rem 0 1rem; }
+        .rd-fabout { font-size: .9rem; line-height: 1.6; color: #B9C5DE; margin: 0 0 1.2rem; max-width: 280px; }
+        .rd-social {
+            display: inline-flex; align-items: center; gap: .5rem; padding: .5rem .85rem; border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, .16); color: #fff; text-decoration: none; font-size: .85rem; font-weight: 600; transition: background .2s, border-color .2s;
+        }
+        .rd-social:hover { background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .32); }
+        .rd-fcol h3 { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #fff; margin: .3rem 0 1rem; }
+        .rd-fcol ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+        .rd-fcol a { color: #B9C5DE; text-decoration: none; font-size: .9rem; transition: color .2s; }
+        .rd-fcol a:hover { color: #fff; }
+        .rd-fcontact p { font-size: .88rem; line-height: 1.55; margin: 0 0 .8rem; }
+        .rd-flabel { font-size: .7rem !important; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #7F93BD; margin: 0 0 .2rem !important; }
+        .rd-fbottom {
+            display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+            margin-top: 3rem; padding-top: 1.4rem; border-top: 1px solid rgba(255, 255, 255, .1); font-size: .82rem; color: #8A9BC0;
+        }
+        .rd-fbottom p { margin: 0; display: flex; gap: .6rem; align-items: center; }
+        .rd-fbottom a { color: #B9C5DE; text-decoration: none; }
+        .rd-fbottom a:hover { color: #fff; }
+        @media (max-width: 1080px) { .rd-fgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .rd-fbrand { grid-column: 1 / -1; } }
+        @media (max-width: 600px) {
+            .rd-footer-in { padding: 3rem 1.25rem 1.4rem; }
+            .rd-fgrid { grid-template-columns: 1fr 1fr; gap: 1.6rem 1.2rem; }
+            .rd-fcontact { grid-column: 1 / -1; }
+        }
+
+        /* REDESIGN: <main> now holds only the full-bleed redesigned sections, so the
+           old 1200px cap and the per-section grey rule no longer apply. Each
+           section centres its own content at 1200px. */
+        main { max-width: none; padding: 0; }
+        /* background rhythm after moving Services up: news grey, services white,
+           proof grey (running into the grey CTA band) */
+        main > .rd-services { background: #fff; border-top: 0; }
+        main > .rd-proof { background: #F4F6FB; border-top: 1px solid #E6EAF2; }
+        main > .rd-proof .rd-q { background: #fff; }
+
+        /* Large quote restyled to match the hero: light graph paper, soft brand
+           glows, navy type with navy/maroon highlights, maroon pill label. */
+        main .rd-quote-main {
+            background: #FBFCFE; color: #0B1F44; border: 1px solid #E3E8F2;
+            box-shadow: 0 14px 34px rgba(11, 31, 68, .08); overflow: hidden;
+        }
+        main .rd-quote-main::after {
+            content: ''; position: absolute; inset: 0; pointer-events: none;
+            background-image:
+                radial-gradient(360px 240px at 92% 12%, rgba(0, 61, 153, .10), transparent 70%),
+                radial-gradient(300px 220px at 8% 100%, rgba(128, 0, 0, .07), transparent 70%),
+                linear-gradient(rgba(0, 61, 153, .06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 61, 153, .06) 1px, transparent 1px);
+            background-size: auto, auto, 46px 46px, 46px 46px;
+        }
+        main .rd-quote-main > * { position: relative; z-index: 1; }
+        /* plain white: no graph paper or glows on the quote */
+        main .rd-quote-main { background: #fff; }
+        main .rd-quote-main::after { content: none; }
+        main .rd-quote-main::before { color: #800000; opacity: .22; z-index: 1; }
+        main .rd-quote-main p { color: #0B1F44; font-weight: 700; letter-spacing: -.01em; }
+        main .rd-quote-main p em { font-style: normal; color: #003d99; }
+        main .rd-quote-main p .rd-red { color: #800000; }
+        @media (max-width: 600px) { main .rd-quote-main { padding-top: 4.2rem; } }
+
+        /* Closing CTA restyled to match the hero: light graph paper, soft brand
+           glows, navy heading with a maroon accent, the hero's own buttons.
+           The thin ribbon along the bottom edge stays. */
+        main .rd-cta {
+            background: #FBFCFE; color: #0B1F44; border: 1px solid #E3E8F2;
+            box-shadow: 0 14px 34px rgba(11, 31, 68, .08);
+        }
+        main .rd-cta::before {
+            content: ''; position: absolute; inset: 0; pointer-events: none;
+            background-image:
+                radial-gradient(420px 260px at 95% 0%, rgba(0, 61, 153, .10), transparent 70%),
+                radial-gradient(360px 240px at 0% 100%, rgba(128, 0, 0, .07), transparent 70%),
+                linear-gradient(rgba(0, 61, 153, .06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 61, 153, .06) 1px, transparent 1px);
+            background-size: auto, auto, 46px 46px, 46px 46px;
+        }
+        main .rd-cta > * { position: relative; z-index: 1; }
+        main .rd-cta .rd-eyebrow { margin-bottom: .9rem; }
+        main .rd-cta h2 { color: #0B1F44; }
+        main .rd-cta h2 .rd-red { color: #800000; }
+        main .rd-cta p { color: #44506A; }
+        main .rd-cta .rd-btn-primary { background: #003d99; color: #fff; box-shadow: 0 10px 24px rgba(0, 61, 153, .25); }
+        main .rd-cta .rd-btn-primary:hover { box-shadow: 0 14px 30px rgba(0, 61, 153, .32); }
+        main .rd-cta .rd-btn-ghost { background: #fff; color: #0B1F44; border: 1.5px solid #D5DBE8; }
+        main .rd-cta .rd-btn-ghost:hover { border-color: #003d99; color: #003d99; }
+        main .rd-quote-main footer {
+            align-self: flex-start; color: #800000; background: #F7E8E8; border: 1px solid #EBCFCF;
+            padding: .35rem .85rem; border-radius: 999px; font-size: .74rem;
+        }
+        .rd-what, .rd-proof, .rd-services, .rd-cta-wrap { border-bottom: 0; }
+        /* the footer component carries a 72px top margin for older pages; the CTA band
+           already ends this one, so it sits flush */
+        main + * footer.site-footer, footer.site-footer { margin-top: 0; }
+
+        /* ================================================================
+           REDESIGN: Services row + closing call to action
+           ================================================================ */
+        .rd-services { padding: 5rem 2rem 4.5rem; background: #F4F6FB; border-top: 1px solid #E6EAF2; scroll-margin-top: 90px; }
+        .rd-services-in { max-width: 1200px; margin: 0 auto; }
+        .rd-svc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+        .rd-svc {
+            display: flex; flex-direction: column; gap: .55rem; text-decoration: none; color: inherit;
+            background: #fff; border: 1px solid #E3E8F2; border-radius: 14px; padding: 1.5rem 1.4rem;
+            transition: transform .25s, box-shadow .25s, border-color .25s;
+        }
+        .rd-svc:hover { transform: translateY(-4px); box-shadow: 0 18px 36px rgba(11, 31, 68, .10); border-color: transparent; }
+        .rd-svc .rd-ic { width: 44px; height: 44px; border-radius: 12px; margin-bottom: .5rem; background: #E8EEFA; color: #003d99; }
+        .rd-svc .rd-ic svg { width: 22px; height: 22px; }
+        .rd-svc h3 { font-size: 1.12rem; font-weight: 700; color: #0B1F44; margin: 0; }
+        .rd-svc p { font-size: .93rem; line-height: 1.55; color: #44506A; margin: 0; }
+        .rd-svc .rd-go { margin-top: auto; padding-top: .3rem; font-weight: 700; font-size: .9rem; color: #003d99; display: inline-flex; gap: .35rem; transition: gap .2s; }
+        .rd-svc:hover .rd-go { gap: .6rem; }
+
+        .rd-cta-wrap { padding: 0 2rem 5rem; background: #F4F6FB; }
+        .rd-cta {
+            position: relative; overflow: hidden; max-width: 1200px; margin: 0 auto;
+            display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;
+            padding: 3rem 3.2rem; border-radius: 22px;
+            background: linear-gradient(135deg, #0B1F44 0%, #003d99 70%, #1B4FB8 100%); color: #fff;
+        }
+        .rd-cta::after {               /* thin maroon-to-blue ribbon along the bottom edge */
+            content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px;
+            background: linear-gradient(90deg, #800000, #B21F23 30%, #4154FF 70%, #8455E0);
+        }
+        .rd-cta h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; line-height: 1.2; margin: 0 0 .5rem; color: #fff; }
+        .rd-cta p { font-size: 1.05rem; line-height: 1.6; color: #C9D6F0; margin: 0; max-width: 560px; }
+        .rd-cta-btns { display: flex; flex-wrap: wrap; gap: .8rem; }
+        .rd-cta .rd-btn-primary { background: #fff; color: #0B1F44; box-shadow: 0 10px 24px rgba(0, 0, 0, .2); }
+        .rd-cta .rd-btn-primary:hover { box-shadow: 0 14px 30px rgba(0, 0, 0, .28); }
+        .rd-cta .rd-btn-ghost { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .4); }
+        .rd-cta .rd-btn-ghost:hover { border-color: #fff; color: #fff; }
+
+        @media (max-width: 1000px) { .rd-svc-grid { grid-template-columns: 1fr; } }
+        @media (max-width: 600px) {
+            .rd-services { padding: 3.5rem 1.25rem 3rem; } .rd-svc-grid { grid-template-columns: 1fr; }
+            .rd-cta-wrap { padding: 0 1.25rem 3.5rem; } .rd-cta { padding: 2.2rem 1.5rem; }
+        }
+
+        /* ================================================================
+           REDESIGN: Proven in production (stories + testimonials)
+           ================================================================ */
+        .rd-proof { padding: 5rem 2rem; background: #fff; }
+        .rd-proof-in { max-width: 1200px; margin: 0 auto; }
+        .rd-stories { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; margin-bottom: 3.5rem; }
+        .rd-case {
+            display: flex; flex-direction: column; gap: .7rem; text-decoration: none; color: inherit;
+            background: #fff; border: 1px solid #E3E8F2; border-radius: 16px; padding: 1.6rem;
+            transition: transform .25s, box-shadow .25s, border-color .25s;
+        }
+        .rd-case:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(11, 31, 68, .10); border-color: transparent; }
+        .rd-case-logo { height: 46px; display: flex; align-items: center; margin-bottom: .3rem; }
+        .rd-case-logo img { max-height: 40px; max-width: 170px; width: auto; display: block; }
+        .rd-case-logo .word { font-size: 1.15rem; font-weight: 800; color: #0B1F44; letter-spacing: -.01em; }
+        .rd-case h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.35; color: #0B1F44; margin: 0; }
+        .rd-case p { font-size: .93rem; line-height: 1.55; color: #44506A; margin: 0; }
+        .rd-uses { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: auto; padding-top: .4rem; }
+        .rd-uses span { font-size: .74rem; font-weight: 700; color: #003d99; background: #E8EEFA; border-radius: 999px; padding: .22rem .6rem; }
+        .rd-case .rd-go { font-weight: 700; font-size: .92rem; color: #800000; display: inline-flex; gap: .35rem; transition: gap .2s; }
+        .rd-case:hover .rd-go { gap: .6rem; }
+
+        /* testimonials: one large quote, four short ones beside it */
+        .rd-quotes { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1.4rem; align-items: stretch; }
+        .rd-quote-main {
+            position: relative; margin: 0; border-radius: 18px; padding: 2.4rem 2.4rem 2.2rem;
+            background: linear-gradient(135deg, #0B1F44, #003d99); color: #fff;
+            display: flex; flex-direction: column; justify-content: center;
+        }
+        .rd-quote-main::before { content: '\201C'; position: absolute; top: .6rem; left: 1.6rem; font: 700 6rem/1 Georgia, serif; color: rgba(255,255,255,.14); }
+        .rd-quote-main p { position: relative; font-size: 1.35rem; line-height: 1.5; font-weight: 600; margin: 0 0 1.2rem; }
+        .rd-quote-main footer, .rd-q footer { font-size: .85rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+        .rd-quote-main footer { color: #B9C8E8; }
+        .rd-qs { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .rd-q { margin: 0; background: #F4F6FB; border: 1px solid #E3E8F2; border-radius: 14px; padding: 1.3rem 1.3rem 1.1rem; display: flex; flex-direction: column; gap: .7rem; }
+        .rd-q p { font-size: .98rem; line-height: 1.5; font-weight: 600; color: #0B1F44; margin: 0; }
+        .rd-q p::before { content: '\201C'; color: #800000; font-weight: 800; margin-right: .1rem; }
+        .rd-q p::after { content: '\201D'; color: #800000; font-weight: 800; margin-left: .05rem; }
+        .rd-q footer { color: #6B7488; margin-top: auto; font-size: .74rem; }
+        .rd-q.wide { grid-column: span 2; }
+        .rd-proof-more { text-align: center; margin-top: 2.4rem; }
+
+        @media (max-width: 1000px) { .rd-stories { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rd-quotes { grid-template-columns: 1fr; } }
+        @media (max-width: 600px) {
+            .rd-proof { padding: 3.5rem 1.25rem; }
+            .rd-stories, .rd-qs { grid-template-columns: 1fr; }
+            .rd-q.wide { grid-column: auto; }
+            .rd-quote-main { padding: 2rem 1.5rem; } .rd-quote-main p { font-size: 1.15rem; }
+        }
+
+        /* ================================================================
+           REDESIGN: What's new (featured story + two latest items)
+           ================================================================ */
+        .rd-news { padding: 5rem 2rem; background: #F4F6FB; border-top: 1px solid #E6EAF2; border-bottom: 1px solid #E6EAF2; }
+        .rd-news-in { max-width: 1200px; margin: 0 auto; }
+        .rd-news-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 2.2rem; }
+        .rd-news-head h2 { font-size: clamp(1.8rem, 3.2vw, 2.4rem); font-weight: 700; line-height: 1.2; letter-spacing: -.015em; color: #0B1F44; margin: 0; }
+        .rd-all { font-weight: 700; color: #003d99; text-decoration: none; display: inline-flex; gap: .35rem; transition: gap .2s; }
+        .rd-all:hover { gap: .6rem; }
+
+        .rd-news-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 1.5rem; }
+        .rd-side { display: grid; gap: 1.5rem; }
+        .rd-story {
+            display: flex; flex-direction: column; overflow: hidden; text-decoration: none; color: inherit;
+            background: #fff; border: 1px solid #E3E8F2; border-radius: 16px;
+            transition: transform .25s, box-shadow .25s;
+        }
+        .rd-story:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(11, 31, 68, .10); }
+        .rd-story img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #fff; }
+        .rd-story-body { padding: 1.5rem 1.6rem 1.6rem; display: flex; flex-direction: column; gap: .55rem; flex: 1; }
+        .rd-tag { font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #800000; }
+        .rd-story h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.3; color: #0B1F44; margin: 0; }
+        .rd-story p { font-size: .96rem; line-height: 1.6; color: #44506A; margin: 0; }
+        .rd-story .rd-go { margin-top: auto; padding-top: .4rem; font-weight: 700; font-size: .95rem; color: #003d99; display: inline-flex; gap: .35rem; transition: gap .2s; }
+        .rd-story:hover .rd-go { gap: .6rem; }
+        /* the featured story sets the pace: bigger title, image on top */
+        .rd-story.feature h3 { font-size: 1.6rem; }
+        .rd-story.feature img { border-bottom: 1px solid #E3E8F2; }
+        /* the two side stories: image left, text right */
+        .rd-story.row { flex-direction: row; }
+        .rd-story.row img { width: 42%; aspect-ratio: auto; height: 100%; min-height: 100%; }
+        .rd-story.row .rd-story-body { padding: 1.3rem 1.4rem; }
+        .rd-story.row h3 { font-size: 1.1rem; }
+        .rd-story.row p { font-size: .9rem; }
+
+        @media (max-width: 960px) {
+            .rd-news-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .rd-news { padding: 3.5rem 1.25rem; }
+            .rd-story.row { flex-direction: column; }
+            .rd-story.row img { width: 100%; aspect-ratio: 16 / 9; height: auto; min-height: 0; }
+        }
+
+        /* ================================================================
+           REDESIGN: What we do (four pillars)
+           ================================================================ */
+        .rd-what { padding: 5rem 2rem; background: #fff; scroll-margin-top: 90px; }
+        .rd-what-in { max-width: 1200px; margin: 0 auto; }
+        .rd-head { max-width: 720px; margin: 0 auto 3rem; text-align: center; }
+        .rd-kicker { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #800000; margin-bottom: .8rem; }
+        .rd-head h2 { font-size: clamp(1.8rem, 3.2vw, 2.4rem); font-weight: 700; line-height: 1.2; letter-spacing: -.015em; color: #0B1F44; margin: 0 0 .9rem; }
+        .rd-head p { font-size: 1.08rem; line-height: 1.65; color: #44506A; margin: 0; }
+
+        .rd-pillars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.4rem; }
+        .rd-pillar {
+            position: relative; display: flex; flex-direction: column;
+            background: #fff; border: 1px solid #E3E8F2; border-radius: 16px; padding: 1.8rem 1.6rem 1.6rem;
+            transition: transform .25s, box-shadow .25s, border-color .25s;
+        }
+        .rd-pillar:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(11, 31, 68, .10); border-color: transparent; }
+        .rd-ic { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.2rem; }
+        .rd-ic svg { width: 26px; height: 26px; }
+        .rd-pillar h3 { font-size: 1.3rem; font-weight: 700; color: #0B1F44; margin: 0 0 .6rem; }
+        .rd-pillar > p { font-size: .97rem; line-height: 1.6; color: #44506A; margin: 0 0 1.2rem; }
+        .rd-chips { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1.4rem; padding: 0; list-style: none; }
+        .rd-chips a {
+            display: inline-block; font-size: .82rem; font-weight: 600; text-decoration: none;
+            color: #0B1F44; background: #F4F6FB; border: 1px solid #E3E8F2; border-radius: 999px; padding: .32rem .75rem;
+            transition: background .2s, border-color .2s, color .2s;
+        }
+        .rd-chips a:hover { background: #fff; border-color: currentColor; }
+        .rd-more { margin-top: auto; font-weight: 700; font-size: .95rem; text-decoration: none; display: inline-flex; gap: .35rem; transition: gap .2s; }
+        .rd-pillar:hover .rd-more { gap: .6rem; }
+
+        /* one accent per pillar, used on the icon tile, chip hover and link */
+        .rd-p-int .rd-ic { background: #E8EEFA; color: #003d99; }  .rd-p-int .rd-more, .rd-p-int .rd-chips a:hover { color: #003d99; }
+        .rd-p-mod .rd-ic { background: #F7E8E8; color: #800000; }  .rd-p-mod .rd-more, .rd-p-mod .rd-chips a:hover { color: #800000; }
+        .rd-p-mon .rd-ic { background: #E4F4F1; color: #0F766E; }  .rd-p-mon .rd-more, .rd-p-mon .rd-chips a:hover { color: #0F766E; }
+        .rd-p-ai  .rd-ic { background: #EFEAFB; color: #5B3CC4; }  .rd-p-ai  .rd-more, .rd-p-ai  .rd-chips a:hover { color: #5B3CC4; }
+        .rd-p-ai::after {
+            content: 'TICSoftware.Ai'; position: absolute; top: 1.2rem; right: 1.2rem;
+            font-size: .68rem; font-weight: 700; letter-spacing: .03em; color: #5B3CC4; background: #EFEAFB; border-radius: 999px; padding: .2rem .55rem;
+        }
+
+        @media (max-width: 1080px) { .rd-pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        @media (max-width: 600px)  { .rd-what { padding: 3.5rem 1.25rem; } .rd-pillars { grid-template-columns: 1fr; } }
+
+        /* ================================================================
+           REDESIGN: hero + client logo strip
+           Light hero in the same family as ticsoftware.ai, in .com's navy
+           and maroon. Replaces the skyline photo and the page intro.
+           ================================================================ */
+        .rd-hero {
+            position: relative; overflow: hidden;
+            padding: 4.5rem 2rem 4rem;
+            background: #F4F6FB;
+        }
+        .rd-hero::before {               /* faint graph paper, fading down */
+            content: ''; position: absolute; inset: 0; pointer-events: none;
+            background-image:
+                linear-gradient(rgba(0, 61, 153, .06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 61, 153, .06) 1px, transparent 1px);
+            background-size: 46px 46px;
+            -webkit-mask-image: radial-gradient(85% 75% at 50% 0%, #000 25%, transparent 85%);
+            mask-image: radial-gradient(85% 75% at 50% 0%, #000 25%, transparent 85%);
+        }
+        .rd-hero::after {                /* soft brand glows */
+            content: ''; position: absolute; inset: 0; pointer-events: none;
+            background:
+                radial-gradient(520px 340px at 88% 30%, rgba(0, 61, 153, .10), transparent 70%),
+                radial-gradient(420px 300px at 70% 95%, rgba(128, 0, 0, .07), transparent 70%);
+        }
+        .rd-hero-in {
+            position: relative; z-index: 1;
+            max-width: 1200px; margin: 0 auto;
+            display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+            gap: 3rem; align-items: center;
+        }
+        .rd-eyebrow {
+            display: inline-flex; align-items: center; gap: .5rem;
+            font-size: .8rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+            color: #800000; background: #F7E8E8; border: 1px solid #EBCFCF;
+            padding: .4rem .9rem; border-radius: 999px; margin-bottom: 1.4rem;
+        }
+        .rd-hero h1 {
+            font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 700;
+            line-height: 1.14; letter-spacing: -.02em; color: #0B1F44;
+            margin: 0 0 1.2rem;
+        }
+        .rd-hero h1 em { font-style: normal; color: #003d99; }
+        .rd-hero h1 .rd-red { color: #800000; }
+        .rd-lede { font-size: 1.15rem; line-height: 1.65; color: #44506A; max-width: 560px; margin: 0 0 2rem; }
+        .rd-ctas { display: flex; flex-wrap: wrap; gap: .9rem; }
+        .rd-btn {
+            display: inline-flex; align-items: center; gap: .5rem;
+            padding: .9rem 1.5rem; border-radius: 10px;
+            font-weight: 700; font-size: 1rem; text-decoration: none;
+            transition: transform .2s, box-shadow .2s, background .2s, border-color .2s;
+        }
+        .rd-btn-primary { background: #003d99; color: #fff; box-shadow: 0 10px 24px rgba(0, 61, 153, .25); }
+        .rd-btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(0, 61, 153, .32); }
+        .rd-btn-ghost { background: #fff; color: #0B1F44; border: 1.5px solid #D5DBE8; }
+        .rd-btn-ghost:hover { border-color: #003d99; color: #003d99; transform: translateY(-2px); }
+        .rd-points { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; list-style: none; padding: 0; margin: 1.8rem 0 0; }
+        .rd-points li { font-size: .92rem; font-weight: 600; color: #5A6478; }
+        .rd-points li::before { content: '\2713'; color: #800000; font-weight: 800; margin-right: .45rem; }
+
+        /* ---- integration diagram ---- */
+        .rd-diagram { position: relative; width: 100%; max-width: 560px; justify-self: end; }
+        .rd-diagram svg { width: 100%; height: auto; display: block; overflow: visible; }
+    /* ---- hero visual: live data flow (Nonstop -> TIC -> destinations) ---- */
+        .fl svg { width: 100%; height: auto; display: block; overflow: visible; }
+        .fl .fl-card { fill: #fff; stroke: #DCE2EF; stroke-width: 1.5; }
+        .fl .fl-t { font: 700 15px 'Segoe UI', Tahoma, sans-serif; fill: #0B1F44; }
+        .fl .fl-s { font: 600 11.5px 'Segoe UI', Tahoma, sans-serif; fill: #6B7488; }
+        .fl .fl-rail { fill: none; stroke: #C9D3EA; stroke-width: 2; stroke-dasharray: 4 6; }
+        .fl .fl-pkt rect { rx: 7; }
+        .fl .fl-pkt text { font: 700 10.5px 'Segoe UI', Tahoma, sans-serif; fill: #fff; }
+        .fl .fl-ring { fill: none; stroke: #800000; stroke-opacity: .25; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: flRing 2.6s ease-out infinite; }
+        @keyframes flRing { 0% { transform: scale(.9); opacity: .9; } 100% { transform: scale(1.35); opacity: 0; } }
+        .fl .fl-tick { animation: flTick 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+        @keyframes flTick { 0%, 60% { transform: scale(1); } 70% { transform: scale(1.35); } 80%, 100% { transform: scale(1); } }
+
+              @media (prefers-reduced-motion: reduce) { .fl .fl-ring, .fl .fl-tick { animation: none; } }
+
+        @media (max-width: 960px) {
+            .rd-hero { padding: 3rem 1.25rem 3rem; }
+            .rd-hero-in { grid-template-columns: 1fr; gap: 2.5rem; }
+            .rd-diagram { justify-self: center; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            }
+
+        /* ================================================================
+           WHO WE ARE page
+           ================================================================ */
+        .rd-dd-toggle.active { color: #003d99; }
+        .ww-crumb { font-size: .85rem; color: #6B7488; margin-bottom: 1rem; }
+        .ww-crumb a { color: #003d99; font-weight: 600; text-decoration: none; }
+        .ww-crumb a:hover { text-decoration: underline; }
+
+        /* hero visual: the leadership team */
+        .ww-team {
+            justify-self: end; width: 100%; max-width: 520px; position: relative;
+            background: #fff; border: 1px solid #E3E8F2; border-radius: 22px; padding: 1.6rem 1.6rem 3.2rem;
+            box-shadow: 0 24px 50px rgba(11, 31, 68, .12);
+        }
+        .ww-team-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.2rem; }
+        .ww-team-head b { font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: #6B7488; }
+        .ww-team-head a { font-size: .88rem; font-weight: 700; color: #003d99; text-decoration: none; }
+        .ww-team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem 1rem; }
+        .ww-person { display: flex; align-items: center; gap: .8rem; }
+        .ww-person img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; border: 3px solid #fff; box-shadow: 0 0 0 1px #E3E8F2, 0 6px 14px rgba(11, 31, 68, .12); }
+        .ww-person b { display: block; font-size: .98rem; color: #0B1F44; }
+        .ww-person span { display: block; font-size: .8rem; line-height: 1.35; color: #6B7488; }
+        .ww-person.lead { grid-column: 1 / -1; padding-bottom: 1.1rem; border-bottom: 1px solid #E3E8F2; }   /* President on his own row above the four chiefs */
+        .ww-person.lead img { width: 72px; height: 72px; }
+        .ww-person.lead b { font-size: 1.08rem; }
+        .ww-badge {
+            position: absolute; left: -18px; bottom: -18px; display: flex; align-items: center; gap: .6rem;
+            background: #0B1F44; color: #fff; border-radius: 14px; padding: .75rem 1rem; box-shadow: 0 16px 30px rgba(11, 31, 68, .25);
+        }
+        .ww-badge strong { font-size: 1.6rem; line-height: 1; }
+        .ww-badge span { font-size: .78rem; line-height: 1.3; color: #C9D6F0; }
+
+        /* our story */
+        .ww-sec { padding: 5rem 2rem; background: #fff; }
+        main > .ww-sec.alt { background: #F4F6FB; border-top: 1px solid #E6EAF2; border-bottom: 1px solid #E6EAF2; }
+        .ww-in { max-width: 1200px; margin: 0 auto; }
+        .ww-story { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 3.5rem; align-items: start; }
+        .ww-story h2 { font-size: clamp(1.8rem, 3.2vw, 2.4rem); font-weight: 700; line-height: 1.2; letter-spacing: -.015em; color: #0B1F44; margin: 0; }
+        .ww-story h2 em { font-style: normal; color: #800000; }
+        .ww-story p { font-size: 1.05rem; line-height: 1.75; color: #44506A; margin: 0 0 1.1rem; }
+        .ww-story p:last-child { margin-bottom: 0; }
+        /* strand animation under the story heading (from the parked ticsoftware.ai hero) */
+        .ww-strands { position: relative; height: 300px; margin-top: 1.8rem; overflow: hidden;
+            -webkit-mask-image: radial-gradient(ellipse 72% 68% at 50% 50%, #000 45%, transparent 100%);
+                    mask-image: radial-gradient(ellipse 72% 68% at 50% 50%, #000 45%, transparent 100%); }
+        .ww-strands svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+        .ww-ribbon { animation: wwDrift1 12s ease-in-out infinite; }
+        .ww-ribbon-fill { opacity: .8; animation: wwColor 9s ease-in-out infinite; }
+        @keyframes wwColor { 0%, 100% { fill: #4154FF; } 33% { fill: #B21F23; } 66% { fill: #6b7280; } }
+        @keyframes wwDrift1 { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-16px); } }
+        @media (prefers-reduced-motion: reduce) { .ww-strands g, .ww-strands path { animation: none; } }
+        @media (max-width: 960px) { .ww-strands { height: 200px; margin-top: 1.2rem; } }
+        .ww-pull {
+            margin: 1.6rem 0 0; padding: 1.2rem 1.4rem; border-radius: 14px; background: #F4F6FB; border: 1px solid #E3E8F2;
+            font-size: 1.12rem; line-height: 1.5; font-weight: 600; color: #0B1F44;
+        }
+        .ww-pull::before { content: '\201C'; color: #800000; font-weight: 800; margin-right: .15rem; }
+        .ww-pull::after { content: '\201D'; color: #800000; font-weight: 800; }
+
+        /* why choose TIC */
+        .ww-why { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
+        .ww-card { background: #fff; border: 1px solid #E3E8F2; border-radius: 16px; padding: 1.8rem 1.6rem; display: flex; flex-direction: column; gap: .6rem; }
+        .ww-card .rd-ic { width: 52px; height: 52px; border-radius: 14px; margin-bottom: .6rem; display: flex; align-items: center; justify-content: center; }
+        .ww-card .rd-ic svg { width: 26px; height: 26px; }
+        .ww-card h3 { font-size: 1.25rem; font-weight: 700; color: #0B1F44; margin: 0; }
+        .ww-card p { font-size: .97rem; line-height: 1.6; color: #44506A; margin: 0 0 .6rem; }
+        .ww-card .rd-chips { margin: auto 0 0; }
+        /* coloured top edge on the "Why choose TIC" cards, matching each card's icon */
+        .ww-why .ww-card { border-top: 4px solid var(--top); }
+        .ww-why .ww-card:nth-child(3n+1) { --top: #800000; }
+        .ww-why .ww-card:nth-child(3n+2) { --top: #003d99; }
+        .ww-why .ww-card:nth-child(3n+3) { --top: #0F766E; }
+
+        /* partners */
+        .ww-partners { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 3rem; align-items: center; }
+        .ww-partners h2 { font-size: clamp(1.6rem, 2.8vw, 2.1rem); font-weight: 700; line-height: 1.2; color: #0B1F44; margin: 0 0 .9rem; }
+        .ww-partners p { font-size: 1.02rem; line-height: 1.7; color: #44506A; margin: 0 0 1.4rem; }
+        .ww-plogos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; list-style: none; margin: 0; padding: 0; }
+        .ww-plogos li { height: 92px; display: flex; align-items: center; justify-content: center; background: #fff; border: 1px solid #E3E8F2; border-radius: 14px; padding: .8rem; }
+        .ww-plogos img { max-height: 54px; max-width: 100%; width: auto; filter: grayscale(1); opacity: .7; transition: filter .25s, opacity .25s; }
+        .ww-plogos li:hover img { filter: none; opacity: 1; }
+        .ww-plogos li.tall img { max-height: 66px; }
+        .ww-plogos li.hpe { grid-row: span 2; height: auto; }
+        .ww-plogos li.hpe img { max-height: 172px; filter: none; opacity: 1; }
+        .ww-plogos li.tight img { max-height: 46px; }
+
+        /* clients */
+        .ww-clients-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
+        .ww-clients-head h2 { font-size: clamp(1.6rem, 2.8vw, 2.1rem); font-weight: 700; line-height: 1.2; color: #0B1F44; margin: 0 0 .6rem; }
+        .ww-clients-head p { font-size: 1.02rem; line-height: 1.7; color: #44506A; margin: 0; max-width: 680px; }
+        .ww-clients-links { display: flex; gap: 1.4rem; flex-wrap: wrap; }
+        .ww-clogos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: .7rem; }
+        .ww-clogos li { flex: 0 0 calc((100% - 2.1rem) / 4); height: 64px; display: flex; align-items: center; justify-content: center; background: #fff; border: 1px solid #E3E8F2; border-radius: 12px; padding: .55rem .7rem; }
+        .ww-clogos img { max-height: 30px; max-width: 100%; width: auto; filter: grayscale(1); opacity: .75; transition: filter .25s, opacity .25s; }
+        .ww-clogos li.tall img { max-height: 44px; }
+        .ww-clogos li:hover img { filter: none; opacity: 1; }
+        @media (max-width: 600px) { .ww-clogos li { flex-basis: calc((100% - 1.4rem) / 3); } }
+
+        @media (max-width: 960px) {
+            .ww-team { justify-self: center; }
+            .ww-story, .ww-partners { grid-template-columns: 1fr; gap: 2rem; }
+            .ww-why { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .ww-sec { padding: 3.5rem 1.25rem; }
+            .ww-team { padding: 1.2rem 1.2rem 3rem; }
+            .ww-team-grid { grid-template-columns: 1fr; }
+            .ww-badge { left: auto; right: 12px; bottom: -22px; }
+            .ww-plogos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        /* Let's talk: open full-width band (no container box), same two-column layout */
+        main .rd-cta-wrap.open { padding: 4.5rem 2rem; background: #F4F6FB; border-top: 1px solid #E6EAF2; }
+        main .rd-cta-wrap.open .rd-cta { background: none; border: 0; box-shadow: none; border-radius: 0; padding: 0; overflow: visible; }
+        main .rd-cta-wrap.open .rd-cta::before, main .rd-cta-wrap.open .rd-cta::after { content: none; }
+        /* the faint grid, soft glows and the red-to-purple ribbon now sit on the full-width band */
+        main .rd-cta-wrap.open { position: relative; overflow: hidden; padding-bottom: calc(4.5rem + 6px); }
+        main .rd-cta-wrap.open::before {
+            content: ''; position: absolute; inset: 0; pointer-events: none;
+            background-image:
+                radial-gradient(520px 300px at 92% 0%, rgba(0, 61, 153, .10), transparent 70%),
+                radial-gradient(440px 280px at 4% 100%, rgba(128, 0, 0, .07), transparent 70%),
+                linear-gradient(rgba(0, 61, 153, .06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 61, 153, .06) 1px, transparent 1px);
+            background-size: auto, auto, 46px 46px, 46px 46px;
+        }
+        main .rd-cta-wrap.open::after {
+            content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px;
+            background: linear-gradient(90deg, #800000, #B21F23 30%, #4154FF 70%, #8455E0);
+        }
+        main .rd-cta-wrap.open .rd-cta { position: relative; z-index: 1; }
+        @media (max-width: 600px) { main .rd-cta-wrap.open { padding: 3.5rem 1.25rem calc(3.5rem + 6px); } }
+
+        /* ================================================================
+           GATEWAY TAS page
+           ================================================================ */
+        /* hero visual: a browser request travels through TAS to a Pathway server and back (8s loop) */
+        .ta-visual { width: 100%; max-width: 560px; justify-self: end; }
+        .ta-card { position: relative; background: #fff; border: 1px solid #DCE2EF; border-radius: 20px; box-shadow: 0 24px 50px rgba(11,31,68,.14); padding: 1.4rem 1.4rem 1.2rem; }
+        .ta-browser { border: 1px solid #DCE2EF; border-radius: 12px; overflow: hidden; }
+        .ta-bbar { display: flex; align-items: center; gap: 6px; padding: 8px 12px; background: #F4F6FB; border-bottom: 1px solid #E3E8F2; }
+        .ta-bbar i { width: 9px; height: 9px; border-radius: 50%; background: #D5DBE8; }
+        .ta-url { margin-left: 8px; flex: 1; font: 600 12px/1 Consolas, monospace; color: #44506A; background: #fff; border: 1px solid #E3E8F2; border-radius: 6px; padding: 6px 9px; }
+        .ta-page { position: relative; height: 112px; padding: 14px 16px; }
+        .ta-page .sk { height: 10px; border-radius: 5px; background: #EEF1F6; margin-bottom: 9px; animation: taSk 8s ease-in-out infinite; }
+        .ta-data { position: absolute; left: 16px; right: 16px; top: 14px; opacity: 0; animation: taData 8s ease-in-out infinite; }
+        .ta-data b { display: block; font-size: 15px; color: #0B1F44; margin-bottom: 8px; }
+        .ta-row { display: flex; justify-content: space-between; font-size: 12.5px; color: #44506A; padding: 5px 0; border-top: 1px solid #EEF1F6; }
+        .ta-row em { font-style: normal; font-weight: 700; color: #16794A; }
+        .ta-spin { position: absolute; left: 50%; top: 50%; width: 26px; height: 26px; margin: -13px; border-radius: 50%; border: 3px solid #E3E8F2; border-top-color: #003d99; opacity: 0; animation: taSpin 8s linear infinite, taRot .8s linear infinite; }
+        .ta-chain { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-top: 1.1rem; }
+        .ta-chain::before { content: ''; position: absolute; left: 12%; right: 12%; top: 23px; height: 2px; background: repeating-linear-gradient(90deg, #CBD5E6 0 6px, transparent 6px 12px); }
+        .ta-n { position: relative; text-align: center; }
+        .ta-n i { position: relative; z-index: 1; display: inline-flex; width: 48px; height: 48px; border-radius: 13px; align-items: center; justify-content: center; background: #fff; border: 2px solid #DCE2EF; color: #9AA4B8; animation: var(--a) 8s linear infinite; }
+        .ta-n i svg { width: 22px; height: 22px; }
+        .ta-n b { display: block; margin-top: .45rem; font-size: .84rem; color: #0B1F44; }
+        .ta-n small { display: block; font-size: .7rem; color: #6B7488; font-weight: 600; }
+        .ta-dot { position: absolute; top: 18px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #003d99; box-shadow: 0 0 12px rgba(0,61,153,.6); z-index: 2; opacity: 0; animation: taDot 8s linear infinite; }
+        .ta-note { margin-top: .9rem; font-size: .8rem; font-weight: 700; color: #44506A; background: #F4F6FB; border-radius: 999px; padding: .4rem .9rem; text-align: center; }
+        @keyframes taDot { 0%, 6% { left: 16.6%; opacity: 0; background: #003d99; } 8% { opacity: 1; } 30% { left: 50%; } 48% { left: 83.3%; background: #003d99; } 52% { left: 83.3%; background: #16794A; } 70% { left: 50%; } 90% { left: 16.6%; opacity: 1; background: #16794A; } 93%, 100% { left: 16.6%; opacity: 0; } }
+        @keyframes taN1 { 0%, 4% { border-color: #DCE2EF; color: #9AA4B8; } 6%, 12% { border-color: #003d99; color: #003d99; } 16%, 86% { border-color: #DCE2EF; color: #9AA4B8; } 90%, 96% { border-color: #16794A; color: #16794A; } 100% { border-color: #DCE2EF; color: #9AA4B8; } }
+        @keyframes taN2 { 0%, 26% { border-color: #DCE2EF; color: #9AA4B8; } 30%, 36% { border-color: #800000; color: #800000; } 40%, 66% { border-color: #DCE2EF; color: #9AA4B8; } 70%, 76% { border-color: #800000; color: #800000; } 80%, 100% { border-color: #DCE2EF; color: #9AA4B8; } }
+        @keyframes taN3 { 0%, 44% { border-color: #DCE2EF; color: #9AA4B8; } 48%, 56% { border-color: #0F766E; color: #0F766E; } 60%, 100% { border-color: #DCE2EF; color: #9AA4B8; } }
+        @keyframes taSpin { 0%, 8% { opacity: 0; } 10%, 88% { opacity: 1; } 90%, 100% { opacity: 0; } }
+        @keyframes taRot { to { transform: rotate(360deg); } }
+        @keyframes taSk { 0%, 88% { opacity: 1; } 90%, 99% { opacity: 0; } 100% { opacity: 1; } }
+        @keyframes taData { 0%, 89% { opacity: 0; } 91%, 99% { opacity: 1; } 100% { opacity: 0; } }
+
+        /* overview + features */
+        .ta-ov { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+        .ta-ov h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 700; color: #0B1F44; margin: .2rem 0 .9rem; line-height: 1.2; }
+        .ta-ov p { font-size: 1.05rem; line-height: 1.7; color: #44506A; margin: 0 0 1rem; }
+        .ta-feats { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .ta-f { background: #fff; border: 1px solid #E3E8F2; border-top: 4px solid var(--c); border-radius: 16px; padding: 1.2rem 1.2rem 1.1rem; }
+        .ta-f .rd-ic { width: 44px; height: 44px; border-radius: 12px; margin: 0 0 .7rem; background: var(--b); color: var(--c); }
+        .ta-f .rd-ic svg { width: 22px; height: 22px; }
+        .ta-f b { display: block; font-size: 1.05rem; color: #0B1F44; margin-bottom: .25rem; }
+        .ta-f span { font-size: .9rem; line-height: 1.5; color: #44506A; }
+        .ta-f.wide { grid-column: 1 / -1; }
+        .ta-langs { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .55rem; }
+        .ta-langs em { font-style: normal; font-size: .76rem; font-weight: 700; padding: .2rem .6rem; border-radius: 999px; background: var(--b); color: var(--c); }
+
+        /* architecture */
+        .ta-arch { position: relative; max-width: 1060px; margin: 0 auto; aspect-ratio: 1060 / 520; background: #fff; border: 1px solid #E3E8F2; border-radius: 22px; overflow: hidden; }
+        .ta-arch svg.w { position: absolute; inset: 0; width: 100%; height: 100%; }
+        .ta-arch svg.w path { fill: none; stroke: #CBD5E6; stroke-width: 2.4; stroke-dasharray: 7 7; animation: taDash 1.6s linear infinite; }
+        .ta-arch svg.w path.hot { stroke: #9DB6E8; }
+        @keyframes taDash { to { stroke-dashoffset: -28; } }
+        .ta-box { position: absolute; transform: translate(-50%, -50%); width: 17%; padding: .7rem .6rem; border-radius: 14px; background: var(--b); border: 2px solid var(--c); text-align: center; }
+        .ta-box b { display: block; font: 800 .95rem/1.2 Consolas, 'Courier New', monospace; color: #0B1F44; }
+        .ta-box span { display: block; margin-top: .25rem; font-size: .76rem; font-weight: 600; color: #44506A; line-height: 1.3; }
+        .ta-box.stack { box-shadow: 6px 6px 0 -2px #fff, 6px 6px 0 0 var(--c), 12px 12px 0 -2px #fff, 12px 12px 0 0 var(--c); }
+        .ta-box.plain { background: #F8FAFD; border-style: dashed; }
+        .ta-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.4rem; margin-top: 1.2rem; font-size: .88rem; color: #44506A; }
+        .ta-legend span { display: inline-flex; align-items: center; gap: .45rem; }
+        .ta-legend i { width: 14px; height: 14px; border-radius: 4px; border: 2px solid var(--c); background: var(--b); }
+
+        /* no change to legacy apps */
+        .ta-keep { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+        .ta-k { background: #fff; border: 1px solid #E3E8F2; border-radius: 18px; padding: 1.5rem 1.4rem; }
+        .ta-k strong { display: block; font-size: 1.15rem; font-weight: 800; color: #0B1F44; margin-bottom: .4rem; }
+        .ta-k p { font-size: .95rem; line-height: 1.6; color: #44506A; margin: 0; }
+        .ta-k .rd-ic { width: 48px; height: 48px; border-radius: 13px; margin: 0 0 .8rem; background: var(--b); color: var(--c); }
+        .ta-k .rd-ic svg { width: 24px; height: 24px; }
+        .md-more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+        .md-more a { display: flex; flex-direction: column; gap: .4rem; text-decoration: none; background: #fff; border: 1px solid #E3E8F2; border-radius: 16px; padding: 1.4rem 1.5rem; transition: transform .25s, box-shadow .25s; }
+        .md-more a:hover { transform: translateY(-3px); box-shadow: 0 16px 32px rgba(11, 31, 68, .08); }
+        .md-more b { font-size: 1.12rem; color: #0B1F44; }
+        .md-more span { font-size: .93rem; line-height: 1.55; color: #44506A; }
+        .md-more em { font-style: normal; font-weight: 700; font-size: .9rem; color: #003d99; margin-top: .2rem; }
+        .rb-more-sec { position: relative; overflow: hidden; isolation: isolate; }
+        .rb-ribbon { position: absolute; inset: 0; z-index: -1; pointer-events: none;
+            -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+                    mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%); }
+        .rb-ribbon svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+        .rb-ribbon .ww-ribbon-fill { opacity: .45; }
+        .rb-more-sec .ww-in { position: relative; }
+        @media (prefers-reduced-motion: reduce) { .rb-ribbon g, .rb-ribbon path { animation: none; } }
+
+        @media (prefers-reduced-motion: reduce) {
+            .ta-dot, .ta-spin, .ta-n i, .ta-arch svg.w path { animation: none; }
+            .ta-dot, .ta-spin { display: none; } .ta-data { animation: none; opacity: 1; } .ta-page .sk { display: none; }
+        }
+        @media (max-width: 960px) {
+            .ta-visual { justify-self: center; }
+            .ta-ov, .ta-keep, .md-more { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 760px) {
+            .ta-arch { aspect-ratio: auto; display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; padding: 1rem; }
+            .ta-arch svg.w { display: none; }
+            .ta-box { position: static; transform: none; width: auto; }
+            .ta-box.stack { box-shadow: none; }
+        }
+        @media (max-width: 600px) { .ta-feats { grid-template-columns: 1fr; } }
     </style>
+    <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Product",
-        "name": "Gateway TAS",
-        "description": "Enable seamless communication between Nonstop TAL/SCOBOL applications and modern web services.",
-        "brand": {
-            "@type": "Brand",
-            "name": "TIC Software"
+        "@type": "Organization",
+        "name": "TIC Software",
+        "url": "https://ticsoftware.com",
+        "logo": "https://ticsoftware.com/images/TIC_2026.png",
+        "description": "TIC Software provides integration, modernization and AI solutions and consulting services for HPE Nonstop systems.",
+        "sameAs": [
+            "https://www.linkedin.com/company/tic-software"
+        ],
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "185 Great Neck Road, 4th Floor, Suite 453",
+            "addressLocality": "Great Neck",
+            "addressRegion": "NY",
+            "postalCode": "11021",
+            "addressCountry": "US"
         },
-        "manufacturer": {
-            "@type": "Organization",
-            "name": "TIC Software",
-            "url": "https://www.ticsoftware.com"
-        },
-        "url": "https://www.ticsoftware.com/gateway-tas.html",
-        "offers": {
-            "@type": "AggregateOffer",
-            "priceCurrency": "USD",
-            "lowPrice": "5000",
-            "highPrice": "50000"
-        },
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.7",
-            "reviewCount": "120",
-            "bestRating": "5",
-            "worstRating": "1"
-        },
-        "category": "Enterprise Software"
+        "contactPoint": [
+            {
+                "@type": "ContactPoint",
+                "contactType": "technical support",
+                "telephone": "+1-516-466-7990",
+                "email": "support@ticsoftware.com"
+            },
+            {
+                "@type": "ContactPoint",
+                "contactType": "sales",
+                "email": "sales-support@ticsoftware.com"
+            }
+        ],
+        "knowsAbout": ["HPE Nonstop", "COBOL Modernization", "Legacy System Integration", "AI Code Intelligence"]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ticsoftware.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Gateway TAS", "item": "https://www.ticsoftware.com/gateway-tas.html" }
+        ]
     }
     </script>
     <link rel="stylesheet" href="header-responsive.css">
 </head>
 <body>
-    <header>
-        <div class="header-content">
-            <a href="/" class="logo">
-                <img src="./images/TIC_2026.png" alt="TIC Software Logo">
+    <!-- Header -->
+    <header class="rd-header">
+        <div class="rd-header-in">
+            <a href="index.html" class="rd-logo" aria-label="TIC Software home">
+                <img src="./images/redesign/tic-logo-mark.png" width="236" height="88" alt="TIC Software">
+                <span class="rd-tagline">The Leader in Nonstop Modernization</span>
             </a>
-            <nav>
-                <a href="index.html">Home</a>
-                <div class="nav-dropdown">
-                    <a href="index.html#about">About Us</a>
-                    <div class="dropdown-menu">
-                        <a href="who-we-are.html">Who We Are</a>
-                        <a href="ticteam.html">TIC Team</a>
-                        <a href="our-partners.html">Our Partners</a>
-                        <a href="our-clients.html">Our Clients</a>
+            <button class="rd-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="rdNav"><span></span><span></span><span></span></button>
+            <nav id="rdNav" class="rd-nav" aria-label="Main">
+                <a href="index.html" class="rd-nav-link">Home</a>
+                    <div class="rd-dd">
+                        <button type="button" class="rd-dd-toggle" aria-haspopup="true">About Us<svg class="rd-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                        <div class="rd-dd-menu">
+                            <a href="who-we-are.html">Who We Are</a>
+                            <a href="ticteam.html">TIC Team</a>
+                            <a href="our-partners.html">Our Partners</a>
+                            <a href="our-clients.html">Our Clients</a>
+                        </div>
                     </div>
-                </div>
-                <div class="nav-dropdown">
-                    <a href="index.html#products">Products</a>
-                    <div class="dropdown-menu">
-                        <a href="messaging.html">Messaging</a>
-                        <a href="gateway.html" class="active">Gateway</a>
-                        <a href="business-intelligence.html">Business Intelligence</a>
-                        <a href="modernize.html">Modernize</a>
+                    <div class="rd-dd">
+                        <a href="index.html#products" class="rd-dd-toggle active">Products<svg class="rd-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                        <div class="rd-dd-menu">
+                            <a href="messaging.html">Messaging</a>
+                            <a href="gateway.html">Gateway</a>
+                            <a href="business-intelligence.html">Business Intelligence</a>
+                            <a href="modernize.html">Modernize</a>
+                        </div>
                     </div>
-                </div>
-                <div class="nav-dropdown">
-                    <a href="index.html#services">Services</a>
-                    <div class="dropdown-menu">
-                        <a href="consulting.html">Consulting</a>
-                        <a href="cloud.html">Cloud</a>
-                        <a href="https://ticsoftware.ai/" target="_blank">GenAI</a>
+                    <div class="rd-dd">
+                        <a href="index.html#services" class="rd-dd-toggle">Services<svg class="rd-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                        <div class="rd-dd-menu">
+                            <a href="consulting.html">Consulting</a>
+                            <a href="cloud.html">Cloud</a>
+                            <a href="https://ticsoftware.ai/" target="_blank" rel="noopener">GenAI</a>
+                        </div>
                     </div>
-                </div>
-                <div class="nav-dropdown">
-                    <a href="index.html#resources">Resources</a>
-                    <div class="dropdown-menu">
-                        <a href="success-stories.html">Success Stories</a>
-                        <a href="tic-news.html">TIC News</a>
-                        <a href="blog.html">Blog</a>
+                    <div class="rd-dd">
+                        <a href="success-stories.html" class="rd-dd-toggle">Resources<svg class="rd-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                        <div class="rd-dd-menu">
+                            <a href="success-stories.html">Success Stories</a>
+                            <a href="tic-news.html">TIC News</a>
+                            <a href="blog.html">Blog</a>
+                        </div>
                     </div>
-                </div>
-                <a href="ticteam.html#get-in-touch">Contact Us</a>
-                <div class="nav-search" style="position: relative;">
-                    <input type="text" id="search-input" class="nav-search-input" placeholder="Search..." autocomplete="off">
-                    <button id="search-btn" class="nav-search-btn" type="button">🔍</button>
+                <div class="nav-search rd-search">
+                    <input type="text" id="search-input" class="rd-search-input" placeholder="Search" autocomplete="off" aria-label="Search the site">
+                    <button id="search-btn" class="rd-search-btn" type="button" aria-label="Search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><line x1="13.5" y1="13.5" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
                     <div id="search-results" class="search-results"></div>
                 </div>
+                <a href="ticteam.html#get-in-touch" class="rd-nav-cta">Contact us</a>
             </nav>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-left">
-            <h1>Gateway TAS</h1>
+    <!-- GATEWAY TAS: Hero -->
+    <section id="home" class="rd-hero">
+        <div class="rd-hero-in">
+            <div>
+                <div class="ww-crumb"><a href="index.html">Home</a> &rsaquo; <a href="gateway.html">Gateway</a> &rsaquo; Gateway TAS</div>
+                <span class="rd-eyebrow">&#9670; TIC Application Server</span>
+                <h1>Pathway, <em>in</em> <span class="rd-red">the browser.</span></h1>
+                <p class="rd-lede">TIC Application Server (TAS) is a Nonstop Guardian-based application with web server functionality. Its primary job is giving web browsers access to Pathway server classes, with little or no change to your legacy applications.</p>
+                <div class="rd-ctas">
+                    <a href="ticteam.html#get-in-touch" class="rd-btn rd-btn-primary">Talk to us &rarr;</a>
+                    <a href="#architecture" class="rd-btn rd-btn-ghost">How it works</a>
+                </div>
+            </div>
+            <div class="ta-visual">
+                <div class="ta-card" role="img" aria-label="A web browser sends a request through TAS to a Pathway server class on Nonstop, and the reply comes back to the browser as a web page.">
+                    <div class="ta-browser" aria-hidden="true">
+                        <div class="ta-bbar"><i></i><i></i><i></i><span class="ta-url">https://intranet/accounts</span></div>
+                        <div class="ta-page"><div class="sk" style="width:55%"></div><div class="sk" style="width:85%"></div><div class="sk" style="width:70%"></div><div class="sk" style="width:40%"></div>
+                            <span class="ta-spin"></span>
+                            <div class="ta-data"><b>Account 0042719</b><div class="ta-row">Status<em>Active</em></div><div class="ta-row">Balance<span>$4,812.37</span></div></div></div>
+                    </div>
+                    <div class="ta-chain" aria-hidden="true">
+                        <span class="ta-dot"></span>
+                        <div class="ta-n" style="--a:taN1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></i><b>Browser</b><small>Internet or intranet</small></div>
+                        <div class="ta-n" style="--a:taN2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></i><b>TAS</b><small>on Nonstop</small></div>
+                        <div class="ta-n" style="--a:taN3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></i><b>Pathway</b><small>server class</small></div>
+                    </div>
+                    <div class="ta-note">Request out, reply back as HTML</div>
+                </div>
+            </div>
         </div>
-        <div class="hero-right"></div>
     </section>
 
     <!-- Main Content -->
     <main>
-        <div style="margin-bottom: 2rem; padding: 1rem; background-color: #f9f9f9; border-left: 4px solid var(--primary-blue); border-radius: 4px;">
-            <a href="./gateway.html" style="color: var(--primary-blue); text-decoration: none; font-weight: 600;">← Back to Gateway Products</a>
-        </div>
-
-        <section>
-            <div class="tas-overview-section">
-                <img src="./images/Products/Gateway/TAS_Overview_Browser.jpg" alt="TAS Overview" class="tas-overview-image">
-                <div class="tas-overview-box">
-                    <h2>TAS Overview</h2>
-                    <p>TIC Application Server (TAS) is a Nonstop™ Guardian based application providing some webserver functionality. TAS's primary utility is access to Pathway™ serverclasses. With a request/reply IPC pair is defined for servers wanting to communicate with web browsers.</p>
+        <!-- GATEWAY TAS: Overview + key features -->
+        <section class="ww-sec" id="overview">
+            <div class="ww-in ta-ov">
+                <div>
+                    <span class="rd-kicker">TAS overview</span>
+                    <h2>A web server that speaks Pathway</h2>
+                    <p>TAS extends the capability of a traditional web server with server-side processing through TACL scripts, plus application-specific gateways for reaching legacy applications.</p>
+                    <p>Programmers can build HTML dynamically from application or database content, and a request/reply pair is defined for servers that need to talk to web browsers.</p>
+                </div>
+                <div class="ta-feats">
+                    <div class="ta-f" style="--c:#800000;--b:#F7E8E8"><div class="rd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg></div><b>HTTP web server</b><span>Serves pages and web files to browsers.</span></div>
+                    <div class="ta-f" style="--c:#0F766E;--b:#E4F4F1"><div class="rd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21 20a6 6 0 0 0-4-5.6"/></svg></div><b>Session manager</b><span>Keeps track of each browser session.</span></div>
+                    <div class="ta-f" style="--c:#B45309;--b:#FDF1E3"><div class="rd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 4 4-4 4M12 16h7"/><rect x="2" y="3" width="20" height="18" rx="2"/></svg></div><b>Interface to TACL</b><span>Server-side processing with TACL scripts.</span></div>
+                    <div class="ta-f" style="--c:#5B3CC4;--b:#EFEAFB"><div class="rd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div><b>Flexible configuration</b><span>Set TAS up to fit your environment.</span></div>
+                    <div class="ta-f wide" style="--c:#003d99;--b:#E8EEFA"><div class="rd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></div><b>Interface to Pathway servers</b><span>Reach your existing server classes, whatever they are written in:</span><div class="ta-langs"><em>TAL</em><em>COBOL</em><em>C</em><em>C++</em></div></div>
                 </div>
             </div>
+        </section>
 
-            <div class="section-separator"></div>
+        <!-- GATEWAY TAS: Architecture -->
+        <section class="ww-sec alt" id="architecture">
+            <div class="ww-in">
+                <div class="rd-head">
+                    <span class="rd-kicker">How it works</span>
+                    <h2>Inside TAS</h2>
+                    <p>A listener hands browser requests to the HTTP server, which serves web files, keeps sessions, runs TACL scripts and calls your Pathway servers.</p>
+                </div>
+                <div class="ta-arch" role="img" aria-label="TAS architecture: a browser connects through the NsklLsnr listener to HttpSvr, which serves web files and works with SessSvr and HttpSess sessions, TaclSvr for TACL scripts, and other Pathway servers.">
+                    <svg class="w" viewBox="0 0 1060 520" preserveAspectRatio="none" aria-hidden="true"><path class="hot" d="M127 260 L403 88"/><path d="M403 88 L403 260"/><path class="hot" d="M127 260 L403 260"/><path d="M700 88 L403 260"/><path d="M403 260 L318 416"/><path d="M318 416 L583 416"/><path d="M403 260 L700 270"/><path class="hot" d="M403 260 L922 354"/><path class="hot" d="M583 416 L922 354"/><path d="M583 416 L700 270"/></svg>
+                    <div class="ta-box " style="left:12%;top:50%;--c:#003d99;--b:#E8EEFA"><b>Browser</b><span>Internet or intranet</span></div><div class="ta-box " style="left:38%;top:17%;--c:#5B3CC4;--b:#EFEAFB"><b>NsklLsnr</b><span>listener</span></div><div class="ta-box stack" style="left:38%;top:50%;--c:#800000;--b:#F7E8E8"><b>HttpSvr</b><span>HTTP web server</span></div><div class="ta-box plain" style="left:66%;top:17%;--c:#6B7488;--b:#F4F6FB"><b>Web files</b><span>static content</span></div><div class="ta-box stack" style="left:30%;top:80%;--c:#0F766E;--b:#E4F4F1"><b>SessSvr</b><span>session manager</span></div><div class="ta-box plain" style="left:55%;top:80%;--c:#6B7488;--b:#F4F6FB"><b>HttpSess</b><span>sessions</span></div><div class="ta-box stack" style="left:66%;top:52%;--c:#B45309;--b:#FDF1E3"><b>TaclSvr</b><span>TACL scripts (SSP)</span></div><div class="ta-box stack" style="left:87%;top:68%;--c:#16794A;--b:#E7F8EF"><b>Other servers</b><span>Pathway: TAL, COBOL, C, C++</span></div>
+                </div>
+                <div class="ta-legend"><span style="--c:#800000;--b:#F7E8E8"><i></i>Stacked boxes run as multiple server processes</span><span style="--c:#6B7488;--b:#F4F6FB"><i style="border-style:dashed"></i>Content and session data</span></div>
+            </div>
+        </section>
 
-            <h2>Key Features</h2>
+        <!-- GATEWAY TAS: Keep the legacy app -->
+        <section class="ww-sec">
+            <div class="ww-in">
+                <div class="rd-head">
+                    <span class="rd-kicker">Why TAS</span>
+                    <h2>Web access, without rewriting what works</h2>
+                    <p>Legacy server environments are costly to maintain or modify. TAS opens them to Internet and intranet browsers with little or no change to the application.</p>
+                </div>
+                <div class="ta-keep">
+                    <article class="ta-k" style="--c:#16794A;--b:#E7F8EF"><div class="rd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><strong>Little or no change</strong><p>Your Pathway server classes stay as they are. TAS does the web work in front of them.</p></article>
+                    <article class="ta-k" style="--c:#003d99;--b:#E8EEFA"><div class="rd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h16l-1.5 16L12 21l-6.5-2z"/><path d="M8.5 8h7l-.5 5-3 1-3-1-.2-2"/></svg></div><strong>Dynamic HTML</strong><p>Build pages on the fly from application or database content.</p></article>
+                    <article class="ta-k" style="--c:#800000;--b:#F7E8E8"><div class="rd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div><strong>Internet or intranet</strong><p>Give users browser access to Nonstop applications, inside or outside your network.</p></article>
+                </div>
+            </div>
+        </section>
 
-            <ul>
-                <li><strong>HTTP Web Server</strong></li>
-                <li><strong>Session Manager</strong></li>
-                <li><strong>Interface to TACL</strong></li>
-                <li><strong>Interface to Pathway Servers</strong> (TAL, COBOL, C, or C++)</li>
-                <li><strong>Flexible configuration</strong></li>
-            </ul>
+        <!-- GATEWAY TAS: More gateway products (ribbon behind) -->
+        <section class="ww-sec alt rb-more-sec">
+            <div class="rb-ribbon" aria-hidden="true">
+                <svg viewBox="0 0 600 500" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs><linearGradient id="rbtaSheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient></defs>
+                    <g class="ww-ribbon">
+                        <path class="ww-ribbon-fill" d="M -40 280 C 140 280, 250 195, 360 175 S 560 95, 680 20 L 680 100 C 560 170, 480 210, 380 270 C 280 330, 150 440, -40 520 Z"/>
+                        <path d="M -40 280 C 140 280, 250 195, 360 175 S 560 95, 680 20 L 680 100 C 560 170, 480 210, 380 270 C 280 330, 150 440, -40 520 Z" fill="url(#rbtaSheen)"/>
+                    </g>
+                </svg>
+            </div>
+            <div class="ww-in">
+                <div class="rd-head">
+                    <span class="rd-kicker">More gateway products</span>
+                    <h2>Keep exploring</h2>
+                </div>
+                <div class="md-more">
+                    <a href="gateway.html#ulinga"><b>uLinga for Kafka</b><span>Publish Nonstop events and data to Kafka clusters.</span><em>Learn more &rarr;</em></a>
+                    <a href="gateway.html#telepath"><b>TelePath</b><span>Use Windows services from Nonstop as if they were Pathway server classes.</span><em>Learn more &rarr;</em></a>
+                    <a href="gateway.html"><b>All gateway products</b><span>Connect Nonstop to Kafka, IBM Mainframes, Splunk, Windows and the web.</span><em>Explore Gateway &rarr;</em></a>
+                </div>
+            </div>
+        </section>
 
-            <p>TAS extends the capability of a traditional Web server to include SSP capability via TACL scripts, and several application-specific gateways for accessing legacy or applications. This allows programmers to dynamically build HTML content based on application or database content. In the case of legacy server environments, which are costly to maintain or modify, there is little or no change required to the application in order to grant access via Internet or intranet Web browsers.</p>
-
-            <div class="section-separator"></div>
-
-            <p class="contact-title">Ready to learn more about Gateway TAS? Contact Us for More Information</p>
-
-            <div class="contact-section">
-                <p><a href="mailto:sales-support@ticsoftware.com">📧 sales-support@ticsoftware.com</a></p>
+        <!-- GATEWAY TAS: Closing call to action -->
+        <section class="rd-cta-wrap open" aria-label="Contact">
+            <div class="rd-cta">
+                <div>
+                    <span class="rd-eyebrow">&#9670; Let&rsquo;s talk</span>
+                    <h2>Put your Pathway applications <span class="rd-red">on the web</span></h2>
+                    <p>Ready to learn more about Gateway TAS? Tell us about your applications and we'll show you how TAS can open them to browsers.</p>
+                </div>
+                <div class="rd-cta-btns">
+                    <a href="ticteam.html#get-in-touch" class="rd-btn rd-btn-primary">Contact us &rarr;</a>
+                    <a href="gateway.html" class="rd-btn rd-btn-ghost">Gateway products</a>
+                </div>
             </div>
         </section>
     </main>
 
     <!-- Footer -->
     
+
     <script src="search-data.js"></script>
     <script src="search.js"></script>
 
     <!-- FOOTER COMPONENT -->
-<footer class="site-footer">
-    <div class="footer-container">
-        <!-- Footer Content -->
-        <div class="footer-content">
-
-            <!-- About Us Column -->
-            <div class="footer-section">
-                <h3 class="footer-title">About Us</h3>
-                <ul class="footer-links">
-                    <li><a href="who-we-are.html">Who We Are</a></li>
-                    <li><a href="ticteam.html">TIC Team</a></li>
-                    <li><a href="our-partners.html">Partners</a></li>
-                    <li><a href="our-clients.html">Clients</a></li>
-                </ul>
+<footer class="rd-footer">
+    <div class="rd-footer-in">
+        <div class="rd-fgrid">
+            <div class="rd-fbrand">
+                <a href="index.html" class="rd-flogo" aria-label="TIC Software home"><img src="./images/redesign/tic-logo-mark-white.png" width="236" height="88" alt="TIC Software"></a>
+                <p class="rd-ftag">The Leader in Nonstop Modernization</p>
+                <p class="rd-fabout">Integration, modernization and AI for HPE Nonstop applications, without replacing them.</p>
+                <a class="rd-social" href="https://www.linkedin.com/company/tic-software" target="_blank" rel="noopener" aria-label="TIC Software on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.475-2.236-1.986-2.236-1.081 0-1.722.722-2.004 1.418-.103.249-.129.597-.129.946v5.441h-3.554s.048-8.829 0-9.743h3.554v1.379c-.009.015-.021.029-.03.042h.03v-.042c.395-.609 1.101-1.473 2.681-1.473 1.957 0 3.425 1.277 3.425 4.024v5.813zM5.337 8.855c-1.144 0-1.915-.759-1.915-1.71 0-.955.77-1.71 1.954-1.71 1.185 0 1.915.755 1.94 1.71 0 .951-.755 1.71-1.979 1.71zm1.581 11.597H3.756V9.567h3.162v10.885zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg><span>LinkedIn</span></a>
             </div>
-
-            <!-- Products Column -->
-            <div class="footer-section">
-                <h3 class="footer-title">Products</h3>
-                <ul class="footer-links">
-                    <li><a href="messaging.html">Messaging</a></li>
-                    <li><a href="gateway.html">Gateway</a></li>
-                    <li><a href="business-intelligence.html">Business Intelligence</a></li>
-                    <li><a href="modernize.html">Modernize</a></li>
-                </ul>
-            </div>
-
-            <!-- Services Column -->
-            <div class="footer-section">
-                <h3 class="footer-title">Services</h3>
-                <ul class="footer-links">
-                    <li><a href="consulting.html">Consulting</a></li>
-                    <li><a href="cloud.html">Cloud</a></li>
-                    <li><a href="https://ticsoftware.ai/" target="_blank">GenAI</a></li>
-                </ul>
-            </div>
-
-            <!-- Resources Column -->
-            <div class="footer-section">
-                <h3 class="footer-title">Resources</h3>
-                <ul class="footer-links">
-                    <li><a href="success-stories.html">Success Stories</a></li>
-                    <li><a href="tic-news.html">TIC News</a></li>
-                    <li><a href="blog.html">TIC Blog</a></li>
-                </ul>
-            </div>
-
-            <!-- Contact Column -->
-            <div class="footer-section footer-contact">
-                <h3 class="footer-title">Contact Us</h3>
-                <div class="contact-item">
-                    <p class="contact-label">Address</p>
-                    <p class="contact-text">
-                        TIC Software, 185 Great Neck RD<br>
-                        4th Floor, Suite 453, Great Neck, NY 11021
-                    </p>
+                <div class="rd-fcol">
+                    <h3>About Us</h3>
+                    <ul>
+                        <li><a href="who-we-are.html">Who We Are</a></li>
+                        <li><a href="ticteam.html">TIC Team</a></li>
+                        <li><a href="our-partners.html">Partners</a></li>
+                        <li><a href="our-clients.html">Clients</a></li>
+                    </ul>
                 </div>
-                <div class="contact-item">
-                    <p class="contact-label">Sales & Support</p>
-                    <p class="contact-text">
-                        <a href="mailto:sales-support@ticsoftware.com">sales-support@ticsoftware.com</a>
-                    </p>
+                <div class="rd-fcol">
+                    <h3>Products</h3>
+                    <ul>
+                        <li><a href="messaging.html">Messaging</a></li>
+                        <li><a href="gateway.html">Gateway</a></li>
+                        <li><a href="business-intelligence.html">Business Intelligence</a></li>
+                        <li><a href="modernize.html">Modernize</a></li>
+                    </ul>
                 </div>
-                <div class="contact-item">
-                    <p class="contact-label">Technical Support</p>
-                    <p class="contact-text">
-                        <a href="tel:516-466-7990">(516) 466-7990</a><br>
-                        <a href="mailto:support@ticsoftware.com">support@ticsoftware.com</a>
-                    </p>
+                <div class="rd-fcol">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="consulting.html">Consulting</a></li>
+                        <li><a href="cloud.html">Cloud</a></li>
+                        <li><a href="https://ticsoftware.ai/" target="_blank" rel="noopener">GenAI</a></li>
+                    </ul>
                 </div>
+                <div class="rd-fcol">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="success-stories.html">Success Stories</a></li>
+                        <li><a href="tic-news.html">TIC News</a></li>
+                        <li><a href="blog.html">TIC Blog</a></li>
+                    </ul>
+                </div>
+            <div class="rd-fcol rd-fcontact">
+                <h3>Contact Us</h3>
+                <p class="rd-flabel">Address</p>
+                <p>185 Great Neck Road<br>4th Floor, Suite 453<br>Great Neck, NY 11021</p>
+                <p class="rd-flabel">Technical support</p>
+                <p><a href="tel:+15164667990">(516) 466-7990</a><br><a href="mailto:support@ticsoftware.com">support@ticsoftware.com</a></p>
+                <p class="rd-flabel">Sales &amp; licensing</p>
+                <p><a href="mailto:sales-support@ticsoftware.com">sales-support@ticsoftware.com</a></p>
             </div>
         </div>
-
-        <!-- Footer Bottom -->
-        <div class="footer-bottom">
-            <div class="footer-copyright">
-                <p>&copy; 2026 TIC Software. All rights reserved.</p>
-            </div>
-            <div class="footer-legal">
-                <a href="privacy-policy.html">Privacy Policy</a>
-                <span class="divider">•</span>
-                <a href="terms-of-use.html">Terms of Use</a>
-            </div>
-            <div class="footer-social">
-                <a href="https://www.linkedin.com/company/tic-software" target="_blank" aria-label="LinkedIn" class="social-link">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.475-2.236-1.986-2.236-1.081 0-1.722.722-2.004 1.418-.103.249-.129.597-.129.946v5.441h-3.554s.048-8.829 0-9.743h3.554v1.379c-.009.015-.021.029-.03.042h.03v-.042c.395-.609 1.101-1.473 2.681-1.473 1.957 0 3.425 1.277 3.425 4.024v5.813zM5.337 8.855c-1.144 0-1.915-.759-1.915-1.71 0-.955.77-1.71 1.954-1.71 1.185 0 1.915.755 1.94 1.71 0 .951-.755 1.71-1.979 1.71zm1.581 11.597H3.756V9.567h3.162v10.885zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/>
-                    </svg>
-                </a>
-            </div>
+        <div class="rd-fbottom">
+            <p>&copy; 2026 TIC Software. All rights reserved.</p>
+            <p><a href="privacy-policy.html">Privacy Policy</a><span aria-hidden="true">&middot;</span><a href="terms-of-use.html">Terms of Use</a></p>
         </div>
     </div>
 </footer>
 
+<script>
+</script>
+
+    <script>
+        // Redesigned header: hamburger toggles the nav on narrow screens, and
+        // dropdown toggles expand inline there instead of navigating.
+        (function () {
+            var header = document.querySelector('.rd-header');
+            var burger = header && header.querySelector('.rd-burger');
+            if (!burger) return;
+            var narrow = function () { return getComputedStyle(burger).display !== 'none'; };
+            burger.addEventListener('click', function () {
+                var open = header.classList.toggle('open');
+                burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+                burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            });
+            header.querySelectorAll('.rd-dd-toggle').forEach(function (t) {
+                t.addEventListener('click', function (e) {
+                    if (!narrow()) return;
+                    e.preventDefault();
+                    t.parentElement.classList.toggle('open');
+                });
+            });
+            header.querySelectorAll('.rd-nav a:not(.rd-dd-toggle)').forEach(function (a) {
+                a.addEventListener('click', function () {
+                    header.classList.remove('open');
+                    burger.setAttribute('aria-expanded', 'false');
+                });
+            });
+        })();
+    </script>
 </body>
 </html>
