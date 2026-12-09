@@ -543,8 +543,16 @@
         .wn-cover:hover img { transform: scale(1.03); }
         .wn-by { font-size: .82rem; font-weight: 600; color: #666; }
         /* the article fills the box so its button lines up with the TICSoftware.Ai button beside it */
-        .wn-article { flex: 1; }
-        .wn-article .btn { align-self: center; margin-top: auto; }
+        /* two stacked items, each a thumbnail beside its text */
+        .wn-article .btn, .wn-partner .btn { align-self: flex-start; margin-top: .3rem; }
+        .wn-partner { flex: 1; }
+        /* the partnership fills the rest of the box, so Visit EigerWorks lines up with the TICSoftware.Ai button */
+        .wn-partner .wn-blog-row { flex: 1; align-items: stretch; }
+        .wn-partner .wn-logo { align-self: start; }
+        .wn-partner .wn-blog-row > div .btn { margin-top: auto; }
+        .wn-partner .wn-kicker { background: var(--primary-blue); }
+        .wn-logo { display: block; border-radius: 6px; border: 1px solid var(--border-gray); background: #F4F4F4; overflow: hidden; }
+        .wn-logo img { display: block; width: 100%; height: auto; }
 
         /* Products Section */
         .products-section {
@@ -1504,15 +1512,31 @@
             <div class="about-box wn-box">
                 <h2>What's New</h2>
 
-                <!-- What's New: Phil Ly's article from The Connection -->
+                <!-- What's New, part 1: Phil Ly's article from The Connection -->
                 <div class="wn-part wn-article">
                     <span class="wn-kicker">Article</span>
-                    <a href="ai-accelerates-nonstop-anchors.html" class="wn-cover"><img width="1000" height="848" src="./images/redesign/ai-anchors-connection-cover.jpg?v=2" alt="Cover of The Connection, November - December 2026: Phil Ly, President, TIC Software, with the cover story AI Accelerates. Nonstop Anchors. Building the AI-Enabled Future of Nonstop"></a>
-                    <h3 class="wn-title">AI Accelerates. Nonstop Anchors.</h3>
-                    <span class="wn-by">By Phil Ly &middot; The Connection, November&ndash;December 2026</span>
-                    <p class="wn-desc">How do you use AI on Nonstop without surrendering evidence, control or accountability? How TIC built Navigator and Atlas to tackle resource scarcity, knowledge loss and modernization risk, plus a five-step roadmap for AI on Nonstop.</p>
-                    <p class="wn-desc">Featuring insights from Tim Dunne, Gabriela Claure and Donald Wickham, and the AI services that help Nonstop teams put it to work on their own code.</p>
-                    <a href="ai-accelerates-nonstop-anchors.html" class="btn">Read the Article</a>
+                    <div class="wn-blog-row">
+                        <a href="ai-accelerates-nonstop-anchors.html" class="wn-cover"><img width="1000" height="848" src="./images/redesign/ai-anchors-connection-cover.jpg?v=2" alt="Cover of The Connection, November - December 2026: Phil Ly, President, TIC Software, with the cover story AI Accelerates. Nonstop Anchors."></a>
+                        <div>
+                            <h3 class="wn-title">AI Accelerates. Nonstop Anchors.</h3>
+                            <span class="wn-by">By Phil Ly &middot; The Connection, Nov&ndash;Dec 2026</span>
+                            <p class="wn-desc">How TIC uses Navigator and Atlas to bring AI to Nonstop without giving up evidence, control or accountability.</p>
+                            <a href="ai-accelerates-nonstop-anchors.html" class="btn">Read the Article</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- What's New, part 2: partnership with EigerWorks -->
+                <div class="wn-part wn-partner">
+                    <span class="wn-kicker">Partnership</span>
+                    <div class="wn-blog-row">
+                        <a href="https://eigerworks.com/" class="wn-logo" target="_blank" rel="noopener"><img width="352" height="237" loading="lazy" src="./images/Logos/EigerWorks.png" alt="EigerWorks: Insight, Innovation, Experience"></a>
+                        <div>
+                            <h3 class="wn-title">Partnership Announcement</h3>
+                            <p class="wn-desc">We are excited to announce that TIC Software is partnering with EigerWorks, the new AI solutions and service company led by Founder &amp; Principal Dave Belliveau, to build AI-assisted solutions for the Nonstop and enterprise markets.</p>
+                            <a href="https://eigerworks.com/" class="btn" target="_blank" rel="noopener">Visit EigerWorks</a>
+                        </div>
+                    </div>
                 </div>
             </div>
             </div>
