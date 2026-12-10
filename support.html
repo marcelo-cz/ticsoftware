@@ -1735,6 +1735,11 @@
             background: #fff; border: 1px solid #E3E8F2; border-radius: 14px; padding: 1rem 1.1rem;
         }
         .sp-dl b { display: block; font-size: 1rem; color: #0B1F44; }
+        /* direct links (support.html#ulinga-kafka): clear the sticky header and flash the card */
+        .sp-dl[id] { scroll-margin-top: 220px; }
+        .sp-dl:target { border-color: #003d99; box-shadow: 0 0 0 3px rgba(0, 61, 153, .18); animation: spFlash 1.6s ease-out 2; }
+        @keyframes spFlash { 0%, 100% { box-shadow: 0 0 0 3px rgba(0, 61, 153, .18); } 50% { box-shadow: 0 0 0 9px rgba(0, 61, 153, .08); } }
+        @media (prefers-reduced-motion: reduce) { .sp-dl:target { animation: none; } }
         .sp-dl small { display: block; font-size: .78rem; color: #6B7488; margin-top: .15rem; }
         .sp-btn {
             flex: 0 0 auto; display: inline-flex; align-items: center; gap: .4rem;
@@ -2040,7 +2045,7 @@
                             <div><b>TeleFTP</b></div>
                             <a class="sp-req" href="mailto:support@ticsoftware.com?subject=Software%20update%20request%3A%20TeleFTP">Request from support</a>
                         </div>
-                        <div class="sp-dl">
+                        <div class="sp-dl" id="ulinga-kafka">
                             <div><b>uLinga for Kafka</b><small>v.4.1-20261207X</small></div>
                             <a class="sp-btn" href="./downloads/ulinga/uLingaKafka-4.1-20261207X.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 21h16"/></svg>Download &middot; 26.3 MB</a>
                         </div>
