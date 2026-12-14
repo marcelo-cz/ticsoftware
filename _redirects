@@ -5,34 +5,167 @@
 # links, bookmarks and search results land on the closest live page instead
 # of the 404 page. The extension-less forms cover Netlify's pretty URLs.
 
-/lightwave-client-faq.html                  /gateway.html   301
-/lightwave-client-faq                       /gateway.html   301
-/lightwave-server-faq.html                  /gateway.html   301
-/lightwave-server-faq                       /gateway.html   301
-/prizm.html                                 /gateway.html   301
-/prizm                                      /gateway.html   301
-/s3utils.html                               /gateway.html   301
-/s3utils                                    /gateway.html   301
-/PDF/LightWave_Client_Datasheet.pdf         /gateway.html   301
-/PDF/LightWave_Server_Datasheet.pdf         /gateway.html   301
-/PDF/Prizm_Datasheet.pdf                    /gateway.html   301
-/PDF/S3Utils_Datasheet.pdf                  /gateway.html   301
+/lightwave-client-faq.html                  /gateway                            301
+/lightwave-client-faq                       /gateway                            301
+/lightwave-server-faq.html                  /gateway                            301
+/lightwave-server-faq                       /gateway                            301
+/prizm.html                                 /gateway                            301
+/prizm                                      /gateway                            301
+/s3utils.html                               /gateway                            301
+/s3utils                                    /gateway                            301
+/PDF/LightWave_Client_Datasheet.pdf         /gateway                            301
+/PDF/LightWave_Server_Datasheet.pdf         /gateway                            301
+/PDF/Prizm_Datasheet.pdf                    /gateway                            301
+/PDF/S3Utils_Datasheet.pdf                  /gateway                            301
 
-/blogs/lightwave-client-json-payload.html   /blog.html      301
-/blogs/lightwave-client-json-payload        /blog.html      301
-/blogs/swagger-lightwave-rest-apis.html     /blog.html      301
-/blogs/swagger-lightwave-rest-apis          /blog.html      301
+/blogs/lightwave-client-json-payload.html   /blog                               301
+/blogs/lightwave-client-json-payload        /blog                               301
+/blogs/swagger-lightwave-rest-apis.html     /blog                               301
+/blogs/swagger-lightwave-rest-apis          /blog                               301
 
 # The per-gallery pages were replaced by one viewer driven by an album
 # manifest (gallery.html?album=<key>). These two were the only ones ever
 # built by hand; their URLs keep working.
 
-/ctug-2026-gallery.html                     /gallery.html?album=ctug-2026    301
-/ctug-2026-gallery                          /gallery.html?album=ctug-2026    301
-/nytug-2026-gallery.html                    /gallery.html?album=nytug-2026   301
-/nytug-2026-gallery                         /gallery.html?album=nytug-2026   301
+/ctug-2026-gallery.html                     /gallery?album=ctug-2026            301
+/ctug-2026-gallery                          /gallery?album=ctug-2026            301
+/nytug-2026-gallery.html                    /gallery?album=nytug-2026           301
+/nytug-2026-gallery                         /gallery?album=nytug-2026           301
 
 # The Support page was reviewed as support-test.html; the shared review link
 # lands on the final page.
-/support-test.html                          /support.html   301
-/support-test                               /support.html   301
+/support-test.html                          /support                            301
+/support-test                               /support                            301
+
+# ===== Canonical URLs (website change plan, phase 1)
+# One hop from any legacy form to the final URL: non-www host, no .html. Generated from the page list.
+# Forced (!) because the .html files exist; /page itself is served from page.html by Netlify.
+/2025-year-to-transform.html                          /2025-year-to-transform                        301!
+/ai-accelerates-nonstop-anchors.html                  /ai-accelerates-nonstop-anchors                301!
+/blog.html                                            /blog                                          301!
+/blogs/2025-transform-nonstop.html                    /blogs/2025-transform-nonstop                  301!
+/blogs/aggregate-nonstop-logs-kafka.html              /blogs/aggregate-nonstop-logs-kafka            301!
+/blogs/cypress-data-analysis.html                     /blogs/cypress-data-analysis                   301!
+/blogs/desktop-development-nonstop.html               /blogs/desktop-development-nonstop             301!
+/blogs/disaster-recovery.html                         /blogs/disaster-recovery                       301!
+/blogs/json-thunder-nonstop.html                      /blogs/json-thunder-nonstop                    301!
+/blogs/kafka-hpe-nonstop-perfect-combo.html           /blogs/kafka-hpe-nonstop-perfect-combo         301!
+/blogs/logwatch-web-interface.html                    /blogs/logwatch-web-interface                  301!
+/blogs/minimize-downtime-logwatch.html                /blogs/minimize-downtime-logwatch              301!
+/blogs/newsletter-2025-transform-nonstop.html         /blogs/newsletter-2025-transform-nonstop       301!
+/blogs/nonstop-integration-logwatch-ulinga.html       /blogs/nonstop-integration-logwatch-ulinga     301!
+/blogs/nonstop-operation-intelligence-top.html        /blogs/nonstop-operation-intelligence-top      301!
+/blogs/page-2.html                                    /blogs/page-2                                  301!
+/blogs/rest-web-service.html                          /blogs/rest-web-service                        301!
+/blogs/tele-technology.html                           /blogs/tele-technology                         301!
+/blogs/telepath-windows-programs.html                 /blogs/telepath-windows-programs               301!
+/blogs/using-top-tcp-ip.html                          /blogs/using-top-tcp-ip                        301!
+/blogs/webcon-ulinga-kafka.html                       /blogs/webcon-ulinga-kafka                     301!
+/blogs/xml-parser-thunder-suite.html                  /blogs/xml-parser-thunder-suite                301!
+/business-intelligence.html                           /business-intelligence                         301!
+/cass-success-story.html                              /cass-success-story                            301!
+/cloud.html                                           /cloud                                         301!
+/consulting.html                                      /consulting                                    301!
+/footer-component.html                                /footer-component                              301!
+/gallagher-bassett-success-story.html                 /gallagher-bassett-success-story               301!
+/galleries.html                                       /galleries                                     301!
+/gallery.html                                         /gallery                                       301!
+/gateway-tas.html                                     /gateway-tas                                   301!
+/gateway.html                                         /gateway                                       301!
+/genai-is-here.html                                   /genai-is-here                                 301!
+/ihc-success-story.html                               /ihc-success-story                             301!
+/index.html                                           /                                              301!
+/ipforwarder.html                                     /ipforwarder                                   301!
+/json-thunder.html                                    /json-thunder                                  301!
+/logwatch-faq.html                                    /logwatch-faq                                  301!
+/logwatch.html                                        /logwatch                                      301!
+/messaging.html                                       /messaging                                     301!
+/modernize.html                                       /modernize                                     301!
+/our-clients.html                                     /our-clients                                   301!
+/our-partners.html                                    /our-partners                                  301!
+/pape-success-story.html                              /pape-success-story                            301!
+/privacy-policy.html                                  /privacy-policy                                301!
+/success-stories.html                                 /success-stories                               301!
+/support.html                                         /support                                       301!
+/telemail-success-story.html                          /telemail-success-story                        301!
+/terms-of-use.html                                    /terms-of-use                                  301!
+/thunder-suite-faq.html                               /thunder-suite-faq                             301!
+/tic-news-page-2.html                                 /tic-news-page-2                               301!
+/tic-news.html                                        /tic-news                                      301!
+/tic-talk-april-2026.html                             /tic-talk-april-2026                           301!
+/ticteam.html                                         /ticteam                                       301!
+/top-faq.html                                         /top-faq                                       301!
+/training.html                                        /training                                      301!
+/ulinga-ds.es.html                                    /ulinga-ds.es                                  301!
+/ulinga-ds.html                                       /ulinga-ds                                     301!
+/ulinga-ee.html                                       /ulinga-ee                                     301!
+/ulinga.html                                          /ulinga                                        301!
+/us-foods-success-story.html                          /us-foods-success-story                        301!
+/webinar-followup.html                                /webinar-followup                              301!
+/who-we-are.html                                      /who-we-are                                    301!
+
+# www: straight to the final URL in one hop
+https://www.ticsoftware.com/2025-year-to-transform.html                  https://ticsoftware.com/2025-year-to-transform                   301!
+https://www.ticsoftware.com/ai-accelerates-nonstop-anchors.html          https://ticsoftware.com/ai-accelerates-nonstop-anchors           301!
+https://www.ticsoftware.com/blog.html                                    https://ticsoftware.com/blog                                     301!
+https://www.ticsoftware.com/blogs/2025-transform-nonstop.html            https://ticsoftware.com/blogs/2025-transform-nonstop             301!
+https://www.ticsoftware.com/blogs/aggregate-nonstop-logs-kafka.html      https://ticsoftware.com/blogs/aggregate-nonstop-logs-kafka       301!
+https://www.ticsoftware.com/blogs/cypress-data-analysis.html             https://ticsoftware.com/blogs/cypress-data-analysis              301!
+https://www.ticsoftware.com/blogs/desktop-development-nonstop.html       https://ticsoftware.com/blogs/desktop-development-nonstop        301!
+https://www.ticsoftware.com/blogs/disaster-recovery.html                 https://ticsoftware.com/blogs/disaster-recovery                  301!
+https://www.ticsoftware.com/blogs/json-thunder-nonstop.html              https://ticsoftware.com/blogs/json-thunder-nonstop               301!
+https://www.ticsoftware.com/blogs/kafka-hpe-nonstop-perfect-combo.html   https://ticsoftware.com/blogs/kafka-hpe-nonstop-perfect-combo    301!
+https://www.ticsoftware.com/blogs/logwatch-web-interface.html            https://ticsoftware.com/blogs/logwatch-web-interface             301!
+https://www.ticsoftware.com/blogs/minimize-downtime-logwatch.html        https://ticsoftware.com/blogs/minimize-downtime-logwatch         301!
+https://www.ticsoftware.com/blogs/newsletter-2025-transform-nonstop.html https://ticsoftware.com/blogs/newsletter-2025-transform-nonstop  301!
+https://www.ticsoftware.com/blogs/nonstop-integration-logwatch-ulinga.html https://ticsoftware.com/blogs/nonstop-integration-logwatch-ulinga 301!
+https://www.ticsoftware.com/blogs/nonstop-operation-intelligence-top.html https://ticsoftware.com/blogs/nonstop-operation-intelligence-top 301!
+https://www.ticsoftware.com/blogs/page-2.html                            https://ticsoftware.com/blogs/page-2                             301!
+https://www.ticsoftware.com/blogs/rest-web-service.html                  https://ticsoftware.com/blogs/rest-web-service                   301!
+https://www.ticsoftware.com/blogs/tele-technology.html                   https://ticsoftware.com/blogs/tele-technology                    301!
+https://www.ticsoftware.com/blogs/telepath-windows-programs.html         https://ticsoftware.com/blogs/telepath-windows-programs          301!
+https://www.ticsoftware.com/blogs/using-top-tcp-ip.html                  https://ticsoftware.com/blogs/using-top-tcp-ip                   301!
+https://www.ticsoftware.com/blogs/webcon-ulinga-kafka.html               https://ticsoftware.com/blogs/webcon-ulinga-kafka                301!
+https://www.ticsoftware.com/blogs/xml-parser-thunder-suite.html          https://ticsoftware.com/blogs/xml-parser-thunder-suite           301!
+https://www.ticsoftware.com/business-intelligence.html                   https://ticsoftware.com/business-intelligence                    301!
+https://www.ticsoftware.com/cass-success-story.html                      https://ticsoftware.com/cass-success-story                       301!
+https://www.ticsoftware.com/cloud.html                                   https://ticsoftware.com/cloud                                    301!
+https://www.ticsoftware.com/consulting.html                              https://ticsoftware.com/consulting                               301!
+https://www.ticsoftware.com/footer-component.html                        https://ticsoftware.com/footer-component                         301!
+https://www.ticsoftware.com/gallagher-bassett-success-story.html         https://ticsoftware.com/gallagher-bassett-success-story          301!
+https://www.ticsoftware.com/galleries.html                               https://ticsoftware.com/galleries                                301!
+https://www.ticsoftware.com/gallery.html                                 https://ticsoftware.com/gallery                                  301!
+https://www.ticsoftware.com/gateway-tas.html                             https://ticsoftware.com/gateway-tas                              301!
+https://www.ticsoftware.com/gateway.html                                 https://ticsoftware.com/gateway                                  301!
+https://www.ticsoftware.com/genai-is-here.html                           https://ticsoftware.com/genai-is-here                            301!
+https://www.ticsoftware.com/ihc-success-story.html                       https://ticsoftware.com/ihc-success-story                        301!
+https://www.ticsoftware.com/index.html                                   https://ticsoftware.com/                                         301!
+https://www.ticsoftware.com/ipforwarder.html                             https://ticsoftware.com/ipforwarder                              301!
+https://www.ticsoftware.com/json-thunder.html                            https://ticsoftware.com/json-thunder                             301!
+https://www.ticsoftware.com/logwatch-faq.html                            https://ticsoftware.com/logwatch-faq                             301!
+https://www.ticsoftware.com/logwatch.html                                https://ticsoftware.com/logwatch                                 301!
+https://www.ticsoftware.com/messaging.html                               https://ticsoftware.com/messaging                                301!
+https://www.ticsoftware.com/modernize.html                               https://ticsoftware.com/modernize                                301!
+https://www.ticsoftware.com/our-clients.html                             https://ticsoftware.com/our-clients                              301!
+https://www.ticsoftware.com/our-partners.html                            https://ticsoftware.com/our-partners                             301!
+https://www.ticsoftware.com/pape-success-story.html                      https://ticsoftware.com/pape-success-story                       301!
+https://www.ticsoftware.com/privacy-policy.html                          https://ticsoftware.com/privacy-policy                           301!
+https://www.ticsoftware.com/success-stories.html                         https://ticsoftware.com/success-stories                          301!
+https://www.ticsoftware.com/support.html                                 https://ticsoftware.com/support                                  301!
+https://www.ticsoftware.com/telemail-success-story.html                  https://ticsoftware.com/telemail-success-story                   301!
+https://www.ticsoftware.com/terms-of-use.html                            https://ticsoftware.com/terms-of-use                             301!
+https://www.ticsoftware.com/thunder-suite-faq.html                       https://ticsoftware.com/thunder-suite-faq                        301!
+https://www.ticsoftware.com/tic-news-page-2.html                         https://ticsoftware.com/tic-news-page-2                          301!
+https://www.ticsoftware.com/tic-news.html                                https://ticsoftware.com/tic-news                                 301!
+https://www.ticsoftware.com/tic-talk-april-2026.html                     https://ticsoftware.com/tic-talk-april-2026                      301!
+https://www.ticsoftware.com/ticteam.html                                 https://ticsoftware.com/ticteam                                  301!
+https://www.ticsoftware.com/top-faq.html                                 https://ticsoftware.com/top-faq                                  301!
+https://www.ticsoftware.com/training.html                                https://ticsoftware.com/training                                 301!
+https://www.ticsoftware.com/ulinga-ds.es.html                            https://ticsoftware.com/ulinga-ds.es                             301!
+https://www.ticsoftware.com/ulinga-ds.html                               https://ticsoftware.com/ulinga-ds                                301!
+https://www.ticsoftware.com/ulinga-ee.html                               https://ticsoftware.com/ulinga-ee                                301!
+https://www.ticsoftware.com/ulinga.html                                  https://ticsoftware.com/ulinga                                   301!
+https://www.ticsoftware.com/us-foods-success-story.html                  https://ticsoftware.com/us-foods-success-story                   301!
+https://www.ticsoftware.com/webinar-followup.html                        https://ticsoftware.com/webinar-followup                         301!
+https://www.ticsoftware.com/who-we-are.html                              https://ticsoftware.com/who-we-are                               301!
+https://www.ticsoftware.com/*                                            https://ticsoftware.com/:splat                                   301!
