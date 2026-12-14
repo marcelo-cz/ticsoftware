@@ -1825,5 +1825,24 @@
 <script>
 </script>
 
+<!-- local-file links: extensionless links work when the page is opened from disk; no effect online -->
+<script>(function () {
+    if (location.protocol !== 'file:') return;
+    var ROOT = new URL('./', location.href);
+    document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a || a.target === '_blank' && /^https?:/.test(a.getAttribute('href'))) return;
+        var h = a.getAttribute('href');
+        if (!h || /^(https?:|mailto:|tel:|javascript:|data:|#)/i.test(h)) return;
+        var m = h.match(/^([^?#]*)(.*)$/), p = m[1], tail = m[2];
+        var last = p.split('/').pop();
+        if (p && /\.[a-z0-9]+$/i.test(last)) return;
+        if (p === '' || p === '.' || p === '..' || /\/$/.test(p)) p = (p === '' ? './' : p.replace(/\/?$/, '/')) + 'index.html';
+        else p = p + '.html';
+        var base = p.charAt(0) === '/' ? ROOT : new URL('.', location.href);
+        e.preventDefault();
+        location.href = new URL(p.replace(/^\//, ''), base).href + tail;
+    }, true);
+})();</script>
 </body>
 </html>
