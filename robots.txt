@@ -8,7 +8,7 @@ Disallow: /private/
 Disallow: /temp/
 
 # Sitemap location
-Sitemap: https://www.ticsoftware.com/sitemap.xml
+Sitemap: https://ticsoftware.com/sitemap.xml
 
 # Crawl delay (optional - adjust if needed)
 Crawl-delay: 1
